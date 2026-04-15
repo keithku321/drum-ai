@@ -1,0 +1,130 @@
+{
+  "slug": "010_guitar_lonely_blue_planet",
+  "title": "ギターと孤独と蒼い惑星",
+  "ground_truth": "/tmp/benchmark_dataset/010_guitar_lonely_blue_planet/ground_truth.json",
+  "prediction": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/010_guitar_lonely_blue_planet.json",
+  "ground_truth_events": 1995,
+  "prediction_events": 3040,
+  "macro_avg": {
+    "precision": 0.1242,
+    "recall": 0.1208,
+    "f1": 0.1199
+  },
+  "timing_stats": {
+    "n_matched": 1002,
+    "mean_error_ms": 28.26,
+    "median_error_ms": 29.7,
+    "std_error_ms": 10.76,
+    "max_error_ms": 50.0,
+    "within_10ms_pct": 7.9,
+    "within_20ms_pct": 18.7
+  },
+  "per_instrument": {
+    "kick": {
+      "instrument": "kick",
+      "precision": 0.1805,
+      "recall": 0.1736,
+      "f1": 0.177,
+      "tp": 100,
+      "fp": 454,
+      "fn": 476,
+      "support": 576
+    },
+    "snare": {
+      "instrument": "snare",
+      "precision": 0.0847,
+      "recall": 0.121,
+      "f1": 0.0996,
+      "tp": 71,
+      "fp": 767,
+      "fn": 516,
+      "support": 587
+    },
+    "hihat": {
+      "instrument": "hihat",
+      "precision": 0.1074,
+      "recall": 0.0678,
+      "f1": 0.0831,
+      "tp": 32,
+      "fp": 266,
+      "fn": 440,
+      "support": 472
+    }
+  },
+  "confusion_matrix": {
+    "hihat": {
+      "rim": 1,
+      "snare": 94,
+      "hihat": 32,
+      "ride": 10,
+      "kick": 120,
+      "tom_lo": 1,
+      "tom_hi": 2,
+      "tom_mid": 6,
+      "__miss__": 206
+    },
+    "crash": {
+      "rim": 1,
+      "kick": 13,
+      "snare": 7,
+      "hihat": 7,
+      "ride": 4,
+      "tom_lo": 1,
+      "__miss__": 31
+    },
+    "kick": {
+      "snare": 89,
+      "tom_hi": 39,
+      "rim": 9,
+      "kick": 100,
+      "hihat": 17,
+      "tom_lo": 13,
+      "tom_mid": 3,
+      "ride": 1,
+      "__miss__": 305
+    },
+    "snare": {
+      "snare": 71,
+      "rim": 2,
+      "ride": 6,
+      "tom_lo": 63,
+      "hihat": 21,
+      "kick": 74,
+      "tom_hi": 41,
+      "tom_mid": 2,
+      "__miss__": 307
+    },
+    "tom_lo": {
+      "snare": 24,
+      "tom_lo": 11,
+      "tom_hi": 22,
+      "hihat": 10,
+      "tom_mid": 2,
+      "rim": 4,
+      "kick": 75,
+      "__miss__": 141
+    },
+    "tom_hi": {
+      "kick": 3,
+      "__miss__": 1,
+      "snare": 0,
+      "hihat": 0
+    },
+    "ride": {
+      "snare": 1,
+      "__miss__": 2,
+      "kick": 0,
+      "hihat": 0
+    },
+    "__fa__": {
+      "kick": 169,
+      "tom_lo": 164,
+      "snare": 552,
+      "rim": 69,
+      "tom_hi": 393,
+      "tom_mid": 451,
+      "hihat": 211,
+      "ride": 29
+    }
+  }
+}

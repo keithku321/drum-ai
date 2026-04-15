@@ -1,0 +1,30 @@
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+celery>=5.4.0
+redis>=5.0.0
+python-multipart>=0.0.9
+websockets>=12.0
+
+# DSP core
+demucs>=4.0.1
+librosa>=0.10.2
+madmom @ git+https://github.com/CPJKU/madmom.git
+numpy>=1.26.0
+scipy>=1.13.0
+soundfile>=0.12.1
+
+# MIDI / Format
+pretty_midi>=0.2.10
+music21>=9.1.0
+
+# ML (ADT classifier)
+torch>=2.3.0
+torchaudio>=2.3.0
+torchcodec>=0.1.0
+nvidia-npp>=13.1.0.44
+scikit-learn>=1.5.0
+matplotlib>=3.8.0
+
+# Utils
+python-dotenv>=1.0.0
+aiofiles>=23.2.0

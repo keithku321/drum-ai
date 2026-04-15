@@ -1,0 +1,138 @@
+{
+  "slug": "025_seiza_ni_naretara",
+  "title": "星座になれたら",
+  "ground_truth": "/tmp/benchmark_dataset/025_seiza_ni_naretara/ground_truth.json",
+  "prediction": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/025_seiza_ni_naretara.json",
+  "ground_truth_events": 1926,
+  "prediction_events": 2216,
+  "macro_avg": {
+    "precision": 0.0709,
+    "recall": 0.045,
+    "f1": 0.0524
+  },
+  "timing_stats": {
+    "n_matched": 593,
+    "mean_error_ms": 37.71,
+    "median_error_ms": 40.3,
+    "std_error_ms": 10.37,
+    "max_error_ms": 49.8,
+    "within_10ms_pct": 3.5,
+    "within_20ms_pct": 8.4
+  },
+  "per_instrument": {
+    "kick": {
+      "instrument": "kick",
+      "precision": 0.0101,
+      "recall": 0.0114,
+      "f1": 0.0107,
+      "tp": 5,
+      "fp": 488,
+      "fn": 435,
+      "support": 440
+    },
+    "snare": {
+      "instrument": "snare",
+      "precision": 0.0477,
+      "recall": 0.0549,
+      "f1": 0.051,
+      "tp": 22,
+      "fp": 439,
+      "fn": 379,
+      "support": 401
+    },
+    "hihat": {
+      "instrument": "hihat",
+      "precision": 0.1548,
+      "recall": 0.0688,
+      "f1": 0.0953,
+      "tp": 61,
+      "fp": 333,
+      "fn": 825,
+      "support": 886
+    }
+  },
+  "confusion_matrix": {
+    "hihat": {
+      "kick": 93,
+      "hihat": 61,
+      "snare": 85,
+      "tom_mid": 24,
+      "tom_lo": 19,
+      "ride": 9,
+      "tom_hi": 1,
+      "__miss__": 594,
+      "rim": 0
+    },
+    "kick": {
+      "snare": 21,
+      "rim": 2,
+      "tom_lo": 5,
+      "hihat": 22,
+      "ride": 8,
+      "kick": 5,
+      "tom_hi": 15,
+      "tom_mid": 3,
+      "__miss__": 359
+    },
+    "snare": {
+      "hihat": 22,
+      "tom_mid": 27,
+      "ride": 4,
+      "kick": 63,
+      "snare": 22,
+      "tom_lo": 12,
+      "tom_hi": 11,
+      "__miss__": 240,
+      "rim": 0
+    },
+    "tom_hi": {
+      "kick": 6,
+      "tom_mid": 1,
+      "hihat": 2,
+      "snare": 7,
+      "tom_hi": 1,
+      "__miss__": 24
+    },
+    "tom_mid": {
+      "snare": 1,
+      "tom_hi": 1,
+      "__miss__": 5,
+      "kick": 0,
+      "hihat": 0
+    },
+    "crash": {
+      "ride": 2,
+      "snare": 6,
+      "rim": 1,
+      "hihat": 1,
+      "kick": 1,
+      "__miss__": 55
+    },
+    "tom_lo": {
+      "tom_hi": 5,
+      "snare": 6,
+      "hihat": 2,
+      "kick": 4,
+      "tom_mid": 3,
+      "rim": 1,
+      "tom_lo": 1,
+      "__miss__": 26
+    },
+    "ride": {
+      "snare": 4,
+      "hihat": 3,
+      "__miss__": 30,
+      "kick": 0
+    },
+    "__fa__": {
+      "hihat": 281,
+      "snare": 309,
+      "kick": 321,
+      "tom_lo": 114,
+      "ride": 111,
+      "tom_hi": 228,
+      "tom_mid": 248,
+      "rim": 11
+    }
+  }
+}

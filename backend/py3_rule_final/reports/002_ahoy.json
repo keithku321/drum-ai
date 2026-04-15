@@ -1,0 +1,141 @@
+{
+  "slug": "002_ahoy",
+  "title": "Ahoy!! 我ら宝鐘海賊団☆",
+  "ground_truth": "/tmp/benchmark_dataset/002_ahoy/ground_truth.json",
+  "prediction": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/002_ahoy.json",
+  "ground_truth_events": 2775,
+  "prediction_events": 3362,
+  "macro_avg": {
+    "precision": 0.1479,
+    "recall": 0.1023,
+    "f1": 0.1165
+  },
+  "timing_stats": {
+    "n_matched": 1139,
+    "mean_error_ms": 26.83,
+    "median_error_ms": 28.3,
+    "std_error_ms": 12.31,
+    "max_error_ms": 49.8,
+    "within_10ms_pct": 13.6,
+    "within_20ms_pct": 25.2
+  },
+  "per_instrument": {
+    "kick": {
+      "instrument": "kick",
+      "precision": 0.0532,
+      "recall": 0.0155,
+      "f1": 0.024,
+      "tp": 10,
+      "fp": 178,
+      "fn": 634,
+      "support": 644
+    },
+    "snare": {
+      "instrument": "snare",
+      "precision": 0.0885,
+      "recall": 0.108,
+      "f1": 0.0973,
+      "tp": 80,
+      "fp": 824,
+      "fn": 661,
+      "support": 741
+    },
+    "hihat": {
+      "instrument": "hihat",
+      "precision": 0.3019,
+      "recall": 0.1835,
+      "f1": 0.2282,
+      "tp": 173,
+      "fp": 400,
+      "fn": 770,
+      "support": 943
+    }
+  },
+  "confusion_matrix": {
+    "crash": {
+      "snare": 22,
+      "ride": 2,
+      "kick": 15,
+      "hihat": 67,
+      "tom_mid": 16,
+      "tom_lo": 13,
+      "tom_hi": 2,
+      "rim": 1,
+      "__miss__": 116
+    },
+    "kick": {
+      "ride": 4,
+      "snare": 46,
+      "tom_mid": 35,
+      "kick": 10,
+      "hihat": 53,
+      "tom_hi": 24,
+      "rim": 6,
+      "tom_lo": 5,
+      "__miss__": 461
+    },
+    "tom_lo": {
+      "tom_mid": 8,
+      "hihat": 25,
+      "tom_lo": 9,
+      "snare": 23,
+      "kick": 5,
+      "rim": 4,
+      "tom_hi": 1,
+      "ride": 1,
+      "__miss__": 104
+    },
+    "snare": {
+      "kick": 18,
+      "tom_mid": 29,
+      "tom_lo": 16,
+      "tom_hi": 11,
+      "snare": 80,
+      "hihat": 74,
+      "rim": 12,
+      "__miss__": 501,
+      "ride": 0
+    },
+    "hihat": {
+      "snare": 130,
+      "hihat": 173,
+      "tom_lo": 64,
+      "tom_mid": 64,
+      "kick": 49,
+      "ride": 1,
+      "tom_hi": 4,
+      "rim": 9,
+      "__miss__": 449
+    },
+    "tom_hi": {
+      "snare": 2,
+      "hihat": 1,
+      "__miss__": 1,
+      "kick": 0
+    },
+    "tom_mid": {
+      "kick": 1,
+      "__miss__": 2,
+      "snare": 0,
+      "hihat": 0
+    },
+    "rim": {
+      "tom_hi": 2,
+      "rim": 2,
+      "__miss__": 2,
+      "kick": 0,
+      "snare": 0,
+      "hihat": 0
+    },
+    "__fa__": {
+      "snare": 601,
+      "tom_mid": 705,
+      "tom_hi": 371,
+      "hihat": 180,
+      "tom_lo": 189,
+      "rim": 75,
+      "kick": 90,
+      "ride": 12
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "slug": "029_yujian_shen",
+  "title": "遇見神",
+  "ground_truth": "/tmp/benchmark_dataset/029_yujian_shen/ground_truth.json",
+  "prediction": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/029_yujian_shen.json",
+  "ground_truth_events": 442,
+  "prediction_events": 922,
+  "macro_avg": {
+    "precision": 0.0643,
+    "recall": 0.0999,
+    "f1": 0.0763
+  },
+  "timing_stats": {
+    "n_matched": 140,
+    "mean_error_ms": 20.09,
+    "median_error_ms": 20.1,
+    "std_error_ms": 7.6,
+    "max_error_ms": 45.0,
+    "within_10ms_pct": 9.3,
+    "within_20ms_pct": 50.0
+  },
+  "per_instrument": {
+    "kick": {
+      "instrument": "kick",
+      "precision": 0.1348,
+      "recall": 0.1792,
+      "f1": 0.1538,
+      "tp": 19,
+      "fp": 122,
+      "fn": 87,
+      "support": 106
+    },
+    "snare": {
+      "instrument": "snare",
+      "precision": 0.0259,
+      "recall": 0.0794,
+      "f1": 0.0391,
+      "tp": 5,
+      "fp": 188,
+      "fn": 58,
+      "support": 63
+    },
+    "hihat": {
+      "instrument": "hihat",
+      "precision": 0.0323,
+      "recall": 0.041,
+      "f1": 0.0361,
+      "tp": 5,
+      "fp": 150,
+      "fn": 117,
+      "support": 122
+    }
+  },
+  "confusion_matrix": {
+    "hihat": {
+      "hihat": 5,
+      "rim": 3,
+      "kick": 13,
+      "snare": 3,
+      "tom_mid": 2,
+      "__miss__": 96,
+      "ride": 0,
+      "tom_hi": 0,
+      "tom_lo": 0
+    },
+    "snare": {
+      "snare": 5,
+      "tom_lo": 1,
+      "hihat": 2,
+      "kick": 4,
+      "tom_hi": 1,
+      "__miss__": 50,
+      "ride": 0,
+      "rim": 0,
+      "tom_mid": 0
+    },
+    "kick": {
+      "kick": 19,
+      "snare": 13,
+      "tom_mid": 1,
+      "tom_hi": 1,
+      "hihat": 4,
+      "rim": 2,
+      "__miss__": 66,
+      "ride": 0,
+      "tom_lo": 0
+    },
+    "tom_hi": {
+      "tom_mid": 1,
+      "snare": 3,
+      "__miss__": 3,
+      "kick": 0,
+      "hihat": 0
+    },
+    "tom_lo": {
+      "kick": 6,
+      "snare": 1,
+      "__miss__": 3,
+      "hihat": 0
+    },
+    "tom_mid": {
+      "snare": 2,
+      "__miss__": 4,
+      "kick": 0,
+      "hihat": 0
+    },
+    "ride": {
+      "snare": 7,
+      "kick": 19,
+      "tom_hi": 2,
+      "hihat": 6,
+      "tom_lo": 3,
+      "ride": 4,
+      "rim": 1,
+      "__miss__": 54
+    },
+    "crash": {
+      "hihat": 3,
+      "snare": 3,
+      "__miss__": 21,
+      "kick": 0
+    },
+    "rim": {
+      "__miss__": 5,
+      "kick": 0,
+      "snare": 0,
+      "hihat": 0
+    },
+    "__fa__": {
+      "hihat": 135,
+      "snare": 156,
+      "ride": 31,
+      "kick": 80,
+      "tom_lo": 121,
+      "tom_mid": 160,
+      "rim": 18,
+      "tom_hi": 81
+    }
+  }
+}

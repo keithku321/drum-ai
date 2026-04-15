@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register — CourseHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="auth-body">
+
+  <div class="auth-container">
+    <div class="auth-left register-left">
+      <a href="index.html" class="logo auth-logo">
+        <span class="logo-icon">◈</span>
+        <span>Course<strong>Hub</strong></span>
+      </a>
+      <div class="auth-left-content">
+        <h2>Join the<br/>course.</h2>
+        <p>Create your account to unlock full access to all course materials, polls, and discussions.</p>
+      </div>
+      <div class="auth-left-footer">HKMU · COMP 3800SEF · Spring 2025</div>
+    </div>
+
+    <div class="auth-right">
+      <div class="auth-form-wrap">
+        <h1 class="auth-title">Create Account</h1>
+        <p class="auth-alt-link">Already have an account? <a href="login.html">Sign in →</a></p>
+
+        <form class="auth-form" onsubmit="handleRegister(event)">
+          <div class="form-row-2">
+            <div class="form-group">
+              <label class="form-label">Username <span class="req">*</span></label>
+              <input type="text" class="form-field" placeholder="e.g. student_b" required />
+              <span class="form-hint">Cannot be changed after registration</span>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Full Name <span class="req">*</span></label>
+              <input type="text" class="form-field" placeholder="e.g. Chan Siu Ming" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Email Address <span class="req">*</span></label>
+            <input type="email" class="form-field" placeholder="e.g. s123456@stu.hkmu.edu.hk" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Phone Number</label>
+            <input type="tel" class="form-field" placeholder="e.g. 9123 4567" />
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label class="form-label">Password <span class="req">*</span></label>
+              <input type="password" class="form-field" placeholder="Min. 8 characters" id="regPwd" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Confirm Password <span class="req">*</span></label>
+              <input type="password" class="form-field" placeholder="Repeat password" id="regPwd2" required />
+            </div>
+          </div>
+
+          <div class="password-strength" id="pwdStrength">
+            <div class="strength-bars">
+              <div class="sb" id="sb1"></div>
+              <div class="sb" id="sb2"></div>
+              <div class="sb" id="sb3"></div>
+              <div class="sb" id="sb4"></div>
+            </div>
+            <span id="strengthLabel">Enter a password</span>
+          </div>
+
+          <div class="form-check-row">
+            <label class="check-label">
+              <input type="checkbox" required />
+              I agree to the course terms and privacy policy
+            </label>
+          </div>
+
+          <button type="submit" class="btn-primary auth-submit-btn">Create Account →</button>
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('regPwd').addEventListener('input', function() {
+      const v = this.value;
+      let score = 0;
+      if (v.length >= 8) score++;
+      if (/[A-Z]/.test(v)) score++;
+      if (/[0-9]/.test(v)) score++;
+      if (/[^A-Za-z0-9]/.test(v)) score++;
+      const colors = ['','#ef4444','#f97316','#eab308','#22c55e'];
+      const labels = ['','Weak','Fair','Good','Strong'];
+      for (let i=1;i<=4;i++) {
+        document.getElementById('sb'+i).style.background = i <= score ? colors[score] : 'var(--border)';
+      }
+      document.getElementById('strengthLabel').textContent = v ? labels[score] || 'Weak' : 'Enter a password';
+    });
+
+    function handleRegister(e) {
+      e.preventDefault();
+      const p1 = document.getElementById('regPwd').value;
+      const p2 = document.getElementById('regPwd2').value;
+      if (p1 !== p2) { alert('Passwords do not match.'); return; }
+      alert('Account created! Redirecting to login...');
+      window.location.href = 'login.html';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,431 @@
+{
+  "backend": "rule",
+  "dataset_dir": "/tmp/benchmark_dataset",
+  "output_dir": "/tmp/benchmark_dataset/benchmark_results/py3_rule",
+  "song_count": 30,
+  "tolerance_ms": 50.0,
+  "group_hihats": true,
+  "per_instrument": {
+    "kick": {
+      "instrument": "kick",
+      "precision": 0.0916,
+      "recall": 0.086,
+      "f1": 0.0887,
+      "tp": 1032,
+      "fp": 10234,
+      "fn": 10969,
+      "support": 12001
+    },
+    "snare": {
+      "instrument": "snare",
+      "precision": 0.0605,
+      "recall": 0.1048,
+      "f1": 0.0767,
+      "tp": 1100,
+      "fp": 17092,
+      "fn": 9392,
+      "support": 10492
+    },
+    "hihat": {
+      "instrument": "hihat",
+      "precision": 0.1578,
+      "recall": 0.0913,
+      "f1": 0.1157,
+      "tp": 1183,
+      "fp": 6315,
+      "fn": 11775,
+      "support": 12958
+    }
+  },
+  "macro_avg": {
+    "precision": 0.1033,
+    "recall": 0.094,
+    "f1": 0.0937
+  },
+  "confusion_matrix": {
+    "hihat": {
+      "snare": 1696,
+      "hihat": 1183,
+      "kick": 1286,
+      "ride": 177,
+      "__miss__": 7295,
+      "tom_lo": 408,
+      "tom_mid": 677,
+      "tom_hi": 69,
+      "rim": 166,
+      "crash": 1
+    },
+    "kick": {
+      "snare": 1208,
+      "tom_hi": 792,
+      "tom_lo": 571,
+      "ride": 104,
+      "__miss__": 7389,
+      "tom_mid": 287,
+      "kick": 1032,
+      "hihat": 490,
+      "rim": 127,
+      "crash": 1
+    },
+    "tom_hi": {
+      "snare": 117,
+      "__miss__": 463,
+      "hihat": 40,
+      "tom_hi": 22,
+      "tom_mid": 20,
+      "ride": 8,
+      "rim": 13,
+      "kick": 105,
+      "tom_lo": 24
+    },
+    "snare": {
+      "ride": 103,
+      "tom_lo": 662,
+      "kick": 757,
+      "tom_hi": 482,
+      "hihat": 495,
+      "snare": 1100,
+      "__miss__": 6330,
+      "tom_mid": 365,
+      "rim": 198,
+      "crash": 0
+    },
+    "tom_mid": {
+      "hihat": 29,
+      "__miss__": 242,
+      "kick": 39,
+      "tom_mid": 17,
+      "tom_hi": 16,
+      "snare": 73,
+      "rim": 4,
+      "ride": 1,
+      "tom_lo": 3
+    },
+    "crash": {
+      "__miss__": 1214,
+      "snare": 324,
+      "ride": 37,
+      "kick": 186,
+      "hihat": 236,
+      "tom_mid": 48,
+      "tom_lo": 52,
+      "tom_hi": 15,
+      "rim": 34
+    },
+    "tom_lo": {
+      "__miss__": 1192,
+      "tom_mid": 67,
+      "hihat": 85,
+      "tom_lo": 84,
+      "snare": 210,
+      "kick": 172,
+      "rim": 22,
+      "tom_hi": 114,
+      "ride": 9
+    },
+    "__fa__": {
+      "snare": 13296,
+      "rim": 1660,
+      "tom_hi": 7664,
+      "tom_mid": 10187,
+      "kick": 7602,
+      "tom_lo": 6972,
+      "hihat": 4882,
+      "ride": 912,
+      "crash": 7
+    },
+    "rim": {
+      "tom_hi": 9,
+      "rim": 4,
+      "__miss__": 71,
+      "snare": 56,
+      "tom_mid": 8,
+      "hihat": 11,
+      "tom_lo": 1,
+      "kick": 0
+    },
+    "ride": {
+      "tom_hi": 22,
+      "hihat": 47,
+      "snare": 112,
+      "kick": 87,
+      "__miss__": 577,
+      "rim": 12,
+      "tom_lo": 20,
+      "ride": 16,
+      "tom_mid": 23
+    }
+  },
+  "songs": [
+    {
+      "slug": "001_2084",
+      "title": "2084",
+      "ground_truth_events": 416,
+      "prediction_events": 1826,
+      "macro_f1": 0.0149,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/001_2084.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/001_2084.json"
+    },
+    {
+      "slug": "002_ahoy",
+      "title": "Ahoy!! 我ら宝鐘海賊団☆",
+      "ground_truth_events": 2775,
+      "prediction_events": 3362,
+      "macro_f1": 0.1165,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/002_ahoy.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/002_ahoy.json"
+    },
+    {
+      "slug": "003_aizo",
+      "title": "AIZO",
+      "ground_truth_events": 1513,
+      "prediction_events": 1872,
+      "macro_f1": 0.141,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/003_aizo.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/003_aizo.json"
+    },
+    {
+      "slug": "004_black_shout",
+      "title": "BLACK SHOUT",
+      "ground_truth_events": 1463,
+      "prediction_events": 3040,
+      "macro_f1": 0.063,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/004_black_shout.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/004_black_shout.json"
+    },
+    {
+      "slug": "005_dont_say_lazy",
+      "title": "Don't say lazy",
+      "ground_truth_events": 1946,
+      "prediction_events": 3314,
+      "macro_f1": 0.0391,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/005_dont_say_lazy.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/005_dont_say_lazy.json"
+    },
+    {
+      "slug": "006_fire_bird",
+      "title": "FIRE BIRD",
+      "ground_truth_events": 2068,
+      "prediction_events": 3860,
+      "macro_f1": 0.1038,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/006_fire_bird.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/006_fire_bird.json"
+    },
+    {
+      "slug": "007_girls_legend_u",
+      "title": "GIRLS' LEGEND U",
+      "ground_truth_events": 1959,
+      "prediction_events": 3361,
+      "macro_f1": 0.1307,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/007_girls_legend_u.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/007_girls_legend_u.json"
+    },
+    {
+      "slug": "008_lettersong",
+      "title": "Lettersong",
+      "ground_truth_events": 800,
+      "prediction_events": 4057,
+      "macro_f1": 0.0086,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/008_lettersong.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/008_lettersong.json"
+    },
+    {
+      "slug": "009_los_los_los",
+      "title": "Los! Los! Los!",
+      "ground_truth_events": 1799,
+      "prediction_events": 2510,
+      "macro_f1": 0.0971,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/009_los_los_los.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/009_los_los_los.json"
+    },
+    {
+      "slug": "010_guitar_lonely_blue_planet",
+      "title": "ギターと孤独と蒼い惑星",
+      "ground_truth_events": 1995,
+      "prediction_events": 3040,
+      "macro_f1": 0.1199,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/010_guitar_lonely_blue_planet.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/010_guitar_lonely_blue_planet.json"
+    },
+    {
+      "slug": "011_masquerade_rhapsody_reuest",
+      "title": "Masuerade Rhapsody Reuest",
+      "ground_truth_events": 1965,
+      "prediction_events": 2479,
+      "macro_f1": 0.1081,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/011_masquerade_rhapsody_reuest.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/011_masquerade_rhapsody_reuest.json"
+    },
+    {
+      "slug": "012_reflect",
+      "title": "REFLECT - Gawr Gura",
+      "ground_truth_events": 1009,
+      "prediction_events": 2098,
+      "macro_f1": 0.1824,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/012_reflect.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/012_reflect.json"
+    },
+    {
+      "slug": "013_u_and_i",
+      "title": "U & I",
+      "ground_truth_events": 1742,
+      "prediction_events": 2780,
+      "macro_f1": 0.0993,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/013_u_and_i.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/013_u_and_i.json"
+    },
+    {
+      "slug": "014_koyoi_tsuki_no_yakata_nite",
+      "title": "今宵月の館にて",
+      "ground_truth_events": 1251,
+      "prediction_events": 2276,
+      "macro_f1": 0.0522,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/014_koyoi_tsuki_no_yakata_nite.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/014_koyoi_tsuki_no_yakata_nite.json"
+    },
+    {
+      "slug": "015_vampire_cover",
+      "title": "ヴァンパイア - 尾丸ポルカ(cover)",
+      "ground_truth_events": 1265,
+      "prediction_events": 1263,
+      "macro_f1": 0.1598,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/015_vampire_cover.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/015_vampire_cover.json"
+    },
+    {
+      "slug": "016_usseewa",
+      "title": "うっせぇわ",
+      "ground_truth_events": 1712,
+      "prediction_events": 1298,
+      "macro_f1": 0.0331,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/016_usseewa.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/016_usseewa.json"
+    },
+    {
+      "slug": "017_umapyoi_densetsu",
+      "title": "うまぴょい伝説",
+      "ground_truth_events": 1905,
+      "prediction_events": 2036,
+      "macro_f1": 0.1282,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/017_umapyoi_densetsu.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/017_umapyoi_densetsu.json"
+    },
+    {
+      "slug": "018_everblue",
+      "title": "エヴァーブルー",
+      "ground_truth_events": 936,
+      "prediction_events": 1995,
+      "macro_f1": 0.2101,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/018_everblue.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/018_everblue.json"
+    },
+    {
+      "slug": "019_goodbye_sengen",
+      "title": "グッバイ宣言",
+      "ground_truth_events": 1182,
+      "prediction_events": 1219,
+      "macro_f1": 0.2012,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/019_goodbye_sengen.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/019_goodbye_sengen.json"
+    },
+    {
+      "slug": "020_fansa",
+      "title": "ファンサ",
+      "ground_truth_events": 1061,
+      "prediction_events": 2496,
+      "macro_f1": 0.0434,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/020_fansa.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/020_fansa.json"
+    },
+    {
+      "slug": "021_fuwafuwa_time",
+      "title": "ふわふわ時間",
+      "ground_truth_events": 1060,
+      "prediction_events": 2644,
+      "macro_f1": 0.0472,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/021_fuwafuwa_time.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/021_fuwafuwa_time.json"
+    },
+    {
+      "slug": "022_tada_kimi_ni_hare",
+      "title": "ただ君に晴れ",
+      "ground_truth_events": 855,
+      "prediction_events": 1587,
+      "macro_f1": 0.0418,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/022_tada_kimi_ni_hare.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/022_tada_kimi_ni_hare.json"
+    },
+    {
+      "slug": "023_tenshi_ni_fureta_yo",
+      "title": "天使にふれたよ！",
+      "ground_truth_events": 1485,
+      "prediction_events": 1916,
+      "macro_f1": 0.0108,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/023_tenshi_ni_fureta_yo.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/023_tenshi_ni_fureta_yo.json"
+    },
+    {
+      "slug": "024_seishun_complex",
+      "title": "青春コンプレックス",
+      "ground_truth_events": 1590,
+      "prediction_events": 2552,
+      "macro_f1": 0.0622,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/024_seishun_complex.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/024_seishun_complex.json"
+    },
+    {
+      "slug": "025_seiza_ni_naretara",
+      "title": "星座になれたら",
+      "ground_truth_events": 1926,
+      "prediction_events": 2216,
+      "macro_f1": 0.0524,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/025_seiza_ni_naretara.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/025_seiza_ni_naretara.json"
+    },
+    {
+      "slug": "026_natsugasumi",
+      "title": "夏霞",
+      "ground_truth_events": 1070,
+      "prediction_events": 2006,
+      "macro_f1": 0.036,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/026_natsugasumi.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/026_natsugasumi.json"
+    },
+    {
+      "slug": "027_tabibito_no_uta",
+      "title": "旅人の唄",
+      "ground_truth_events": 1214,
+      "prediction_events": 2381,
+      "macro_f1": 0.0516,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/027_tabibito_no_uta.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/027_tabibito_no_uta.json"
+    },
+    {
+      "slug": "028_hokoritakai_idol",
+      "title": "誇り高きアイドル",
+      "ground_truth_events": 989,
+      "prediction_events": 2817,
+      "macro_f1": 0.0818,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/028_hokoritakai_idol.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/028_hokoritakai_idol.json"
+    },
+    {
+      "slug": "029_yujian_shen",
+      "title": "遇見神",
+      "ground_truth_events": 442,
+      "prediction_events": 922,
+      "macro_f1": 0.0763,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/029_yujian_shen.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/029_yujian_shen.json"
+    },
+    {
+      "slug": "030_boku_no_sensou",
+      "title": "僕の戦争",
+      "ground_truth_events": 471,
+      "prediction_events": 1050,
+      "macro_f1": 0.1219,
+      "report_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/reports/030_boku_no_sensou.json",
+      "prediction_path": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/030_boku_no_sensou.json"
+    }
+  ]
+}

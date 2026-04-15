@@ -1,0 +1,137 @@
+{
+  "slug": "021_fuwafuwa_time",
+  "title": "ふわふわ時間",
+  "ground_truth": "/tmp/benchmark_dataset/021_fuwafuwa_time/ground_truth.json",
+  "prediction": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/021_fuwafuwa_time.json",
+  "ground_truth_events": 1060,
+  "prediction_events": 2644,
+  "macro_avg": {
+    "precision": 0.0423,
+    "recall": 0.0567,
+    "f1": 0.0472
+  },
+  "timing_stats": {
+    "n_matched": 284,
+    "mean_error_ms": 28.9,
+    "median_error_ms": 32.25,
+    "std_error_ms": 14.65,
+    "max_error_ms": 49.9,
+    "within_10ms_pct": 15.8,
+    "within_20ms_pct": 29.2
+  },
+  "per_instrument": {
+    "kick": {
+      "instrument": "kick",
+      "precision": 0.0156,
+      "recall": 0.0241,
+      "f1": 0.019,
+      "tp": 7,
+      "fp": 441,
+      "fn": 283,
+      "support": 290
+    },
+    "snare": {
+      "instrument": "snare",
+      "precision": 0.0421,
+      "recall": 0.0806,
+      "f1": 0.0553,
+      "tp": 27,
+      "fp": 614,
+      "fn": 308,
+      "support": 335
+    },
+    "hihat": {
+      "instrument": "hihat",
+      "precision": 0.0691,
+      "recall": 0.0654,
+      "f1": 0.0672,
+      "tp": 17,
+      "fp": 229,
+      "fn": 243,
+      "support": 260
+    }
+  },
+  "confusion_matrix": {
+    "crash": {
+      "snare": 12,
+      "rim": 2,
+      "kick": 4,
+      "hihat": 3,
+      "ride": 1,
+      "tom_mid": 1,
+      "__miss__": 63
+    },
+    "kick": {
+      "tom_hi": 24,
+      "kick": 7,
+      "ride": 12,
+      "hihat": 17,
+      "snare": 14,
+      "rim": 2,
+      "tom_lo": 1,
+      "__miss__": 213,
+      "tom_mid": 0
+    },
+    "snare": {
+      "tom_mid": 4,
+      "tom_hi": 14,
+      "tom_lo": 4,
+      "kick": 21,
+      "snare": 27,
+      "hihat": 12,
+      "ride": 3,
+      "rim": 2,
+      "__miss__": 248
+    },
+    "hihat": {
+      "snare": 40,
+      "kick": 12,
+      "ride": 3,
+      "hihat": 17,
+      "rim": 2,
+      "tom_mid": 1,
+      "__miss__": 185,
+      "tom_hi": 0,
+      "tom_lo": 0
+    },
+    "tom_hi": {
+      "ride": 1,
+      "rim": 1,
+      "hihat": 1,
+      "snare": 4,
+      "tom_hi": 3,
+      "kick": 1,
+      "__miss__": 26
+    },
+    "ride": {
+      "kick": 1,
+      "snare": 1,
+      "hihat": 1,
+      "__miss__": 10
+    },
+    "tom_lo": {
+      "snare": 1,
+      "ride": 1,
+      "kick": 2,
+      "tom_hi": 1,
+      "hihat": 1,
+      "__miss__": 10
+    },
+    "tom_mid": {
+      "hihat": 1,
+      "snare": 1,
+      "__miss__": 21,
+      "kick": 0
+    },
+    "__fa__": {
+      "snare": 541,
+      "rim": 67,
+      "hihat": 193,
+      "tom_hi": 362,
+      "kick": 400,
+      "ride": 67,
+      "tom_mid": 372,
+      "tom_lo": 358
+    }
+  }
+}

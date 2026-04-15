@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+.env
+.env.local
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.env.local
+
+# Temp files
+/tmp/
+*.wav
+*.mp3
+*.flac
+
+# IDE
+.vscode/
+.idea/
+*.DS_Store
+
+# Large datasets / caches / demucs output — too big for git
+data_backup/
+py3_rule_partial_sync/
+{backend/
+*.pkl
+
+# Logs
+*.log
+benchmark-run.*
+http-server*.log
+zip-server*.log

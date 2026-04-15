@@ -1,0 +1,127 @@
+{
+  "slug": "022_tada_kimi_ni_hare",
+  "title": "ただ君に晴れ",
+  "ground_truth": "/tmp/benchmark_dataset/022_tada_kimi_ni_hare/ground_truth.json",
+  "prediction": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/022_tada_kimi_ni_hare.json",
+  "ground_truth_events": 855,
+  "prediction_events": 1587,
+  "macro_avg": {
+    "precision": 0.0417,
+    "recall": 0.0542,
+    "f1": 0.0418
+  },
+  "timing_stats": {
+    "n_matched": 113,
+    "mean_error_ms": 18.69,
+    "median_error_ms": 15.8,
+    "std_error_ms": 15.13,
+    "max_error_ms": 48.8,
+    "within_10ms_pct": 44.2,
+    "within_20ms_pct": 56.6
+  },
+  "per_instrument": {
+    "kick": {
+      "instrument": "kick",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 162,
+      "fn": 242,
+      "support": 242
+    },
+    "snare": {
+      "instrument": "snare",
+      "precision": 0.0311,
+      "recall": 0.0952,
+      "f1": 0.0469,
+      "tp": 20,
+      "fp": 623,
+      "fn": 190,
+      "support": 210
+    },
+    "hihat": {
+      "instrument": "hihat",
+      "precision": 0.0939,
+      "recall": 0.0674,
+      "f1": 0.0785,
+      "tp": 23,
+      "fp": 222,
+      "fn": 318,
+      "support": 341
+    }
+  },
+  "confusion_matrix": {
+    "snare": {
+      "snare": 20,
+      "kick": 4,
+      "ride": 1,
+      "hihat": 7,
+      "tom_mid": 1,
+      "tom_hi": 2,
+      "__miss__": 175,
+      "crash": 0,
+      "rim": 0,
+      "tom_lo": 0
+    },
+    "kick": {
+      "snare": 10,
+      "tom_hi": 3,
+      "ride": 1,
+      "hihat": 6,
+      "tom_lo": 2,
+      "rim": 1,
+      "__miss__": 219,
+      "kick": 0,
+      "crash": 0,
+      "tom_mid": 0
+    },
+    "hihat": {
+      "snare": 14,
+      "hihat": 23,
+      "ride": 3,
+      "tom_hi": 1,
+      "kick": 4,
+      "tom_mid": 2,
+      "rim": 2,
+      "__miss__": 292,
+      "crash": 0,
+      "tom_lo": 0
+    },
+    "crash": {
+      "hihat": 1,
+      "__miss__": 21,
+      "kick": 0,
+      "snare": 0
+    },
+    "tom_lo": {
+      "snare": 1,
+      "__miss__": 23,
+      "kick": 0,
+      "hihat": 0
+    },
+    "tom_hi": {
+      "kick": 2,
+      "__miss__": 4,
+      "snare": 0,
+      "hihat": 0
+    },
+    "tom_mid": {
+      "kick": 1,
+      "hihat": 1,
+      "__miss__": 8,
+      "snare": 0
+    },
+    "__fa__": {
+      "snare": 598,
+      "tom_hi": 128,
+      "tom_mid": 268,
+      "hihat": 207,
+      "rim": 25,
+      "ride": 15,
+      "kick": 151,
+      "tom_lo": 81,
+      "crash": 1
+    }
+  }
+}

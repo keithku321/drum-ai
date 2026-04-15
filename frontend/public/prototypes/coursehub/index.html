@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CourseHub — Online Learning Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">◈</span>
+        <span>Course<strong>Hub</strong></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="lecture.html">Lectures</a>
+        <a href="poll.html">Polls</a>
+        <a href="history.html">History</a>
+      </div>
+      <div class="nav-actions">
+        <button class="lang-btn" onclick="toggleLang(this)">
+          <span class="lang-en">中文</span>
+          <span class="lang-zh" style="display:none">English</span>
+        </button>
+        <a href="login.html" class="btn-outline">Sign In</a>
+        <a href="register.html" class="btn-primary">Register</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-badge">COMP 3800SEF · Spring 2025</div>
+      <h1 class="hero-title">
+        Master Web<br/>
+        <em>Application</em><br/>
+        Development
+      </h1>
+      <p class="hero-subtitle">
+        A comprehensive course covering full-stack development, Spring Boot, Jakarta EE, and modern software engineering practices.
+      </p>
+      <div class="hero-cta">
+        <a href="lecture.html" class="btn-primary btn-lg">Browse Lectures →</a>
+        <a href="register.html" class="btn-ghost btn-lg">Join Course</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>12</strong><span>Lectures</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>48</strong><span>Students</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>6</strong><span>Active Polls</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="code-card">
+        <div class="code-card-header">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="code-filename">CourseApplication.java</span>
+        </div>
+        <pre class="code-body"><span class="c-kw">@SpringBootApplication</span>
+<span class="c-kw">public class</span> <span class="c-cls">CourseApplication</span> {
+
+  <span class="c-kw">public static void</span> main(
+    String[] args
+  ) {
+    <span class="c-cls">SpringApplication</span>
+      .run(<span class="c-cls">CourseApplication</span>
+        .<span class="c-kw">class</span>, args);
+  }
+}</pre>
+      </div>
+      <div class="floating-tag tag-1">Spring Boot 3.x</div>
+      <div class="floating-tag tag-2">Jakarta EE</div>
+      <div class="floating-tag tag-3">H2 Database</div>
+    </div>
+  </section>
+
+  <!-- COURSE INFO BANNER -->
+  <section class="info-band">
+    <div class="container">
+      <div class="info-grid">
+        <div class="info-item">
+          <div class="info-icon">📅</div>
+          <div>
+            <strong>Schedule</strong>
+            <span>Mon &amp; Wed, 10:00–12:00</span>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">👨‍🏫</div>
+          <div>
+            <strong>Instructor</strong>
+            <span>Prof. Chan Wei Ming</span>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">🏛️</div>
+          <div>
+            <strong>Room</strong>
+            <span>LT-301, Block A</span>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">🎓</div>
+          <div>
+            <strong>Credits</strong>
+            <span>3 Units · Year 3</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LECTURES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="section-label">COURSE CONTENT</p>
+          <h2 class="section-title">Lectures</h2>
+        </div>
+        <a href="lecture.html" class="btn-outline">View All →</a>
+      </div>
+      <div class="lectures-grid">
+
+        <a href="lecture.html" class="lecture-card">
+          <div class="lecture-num">01</div>
+          <div class="lecture-body">
+            <span class="lecture-tag">Foundation</span>
+            <h3>Introduction to Spring Boot 3</h3>
+            <p>Project setup, auto-configuration, and the Spring ecosystem overview.</p>
+          </div>
+          <div class="lecture-footer">
+            <span class="material-badge">📄 3 Materials</span>
+            <span class="arrow-link">→</span>
+          </div>
+        </a>
+
+        <a href="lecture.html" class="lecture-card featured">
+          <div class="lecture-num">02</div>
+          <div class="lecture-body">
+            <span class="lecture-tag">Security</span>
+            <h3>Spring Security &amp; RBAC</h3>
+            <p>Authentication, authorization, role-based access control with JWT.</p>
+          </div>
+          <div class="lecture-footer">
+            <span class="material-badge">📄 5 Materials</span>
+            <span class="arrow-link">→</span>
+          </div>
+        </a>
+
+        <a href="lecture.html" class="lecture-card">
+          <div class="lecture-num">03</div>
+          <div class="lecture-body">
+            <span class="lecture-tag">Data</span>
+            <h3>JPA &amp; H2 Database</h3>
+            <p>Entity mapping, repositories, CRUD operations, and query methods.</p>
+          </div>
+          <div class="lecture-footer">
+            <span class="material-badge">📄 4 Materials</span>
+            <span class="arrow-link">→</span>
+          </div>
+        </a>
+
+        <a href="lecture.html" class="lecture-card">
+          <div class="lecture-num">04</div>
+          <div class="lecture-body">
+            <span class="lecture-tag">Views</span>
+            <h3>JSP &amp; JSTL with Jakarta EE</h3>
+            <p>Dynamic views, expression language, taglib declarations, and form handling.</p>
+          </div>
+          <div class="lecture-footer">
+            <span class="material-badge">📄 6 Materials</span>
+            <span class="arrow-link">→</span>
+          </div>
+        </a>
+
+        <a href="lecture.html" class="lecture-card">
+          <div class="lecture-num">05</div>
+          <div class="lecture-body">
+            <span class="lecture-tag">Uploads</span>
+            <h3>File Upload &amp; Download</h3>
+            <p>MultipartFile handling, Blob storage, custom DownloadingView implementation.</p>
+          </div>
+          <div class="lecture-footer">
+            <span class="material-badge">📄 2 Materials</span>
+            <span class="arrow-link">→</span>
+          </div>
+        </a>
+
+        <a href="lecture.html" class="lecture-card">
+          <div class="lecture-num">06</div>
+          <div class="lecture-body">
+            <span class="lecture-tag">Patterns</span>
+            <h3>PRG &amp; MVC Patterns</h3>
+            <p>Post-Redirect-Get, RedirectView, ConcurrentHashMap for thread safety.</p>
+          </div>
+          <div class="lecture-footer">
+            <span class="material-badge">📄 3 Materials</span>
+            <span class="arrow-link">→</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- POLLS -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="section-label">STUDENT ENGAGEMENT</p>
+          <h2 class="section-title">Active Polls</h2>
+        </div>
+        <a href="poll.html" class="btn-outline">View All →</a>
+      </div>
+      <div class="polls-list">
+
+        <div class="poll-item">
+          <div class="poll-meta">
+            <span class="poll-status active">Live</span>
+            <span class="poll-votes">32 votes</span>
+          </div>
+          <h3 class="poll-question">Which backend framework do you prefer for this project?</h3>
+          <div class="poll-preview-bars">
+            <div class="bar-row">
+              <span>Spring Boot</span>
+              <div class="bar-track"><div class="bar-fill" style="width:65%"></div></div>
+              <span>65%</span>
+            </div>
+            <div class="bar-row">
+              <span>Quarkus</span>
+              <div class="bar-track"><div class="bar-fill" style="width:15%"></div></div>
+              <span>15%</span>
+            </div>
+          </div>
+          <a href="poll.html" class="vote-link">Vote Now →</a>
+        </div>
+
+        <div class="poll-item">
+          <div class="poll-meta">
+            <span class="poll-status active">Live</span>
+            <span class="poll-votes">18 votes</span>
+          </div>
+          <h3 class="poll-question">How many hours per week do you spend on coursework?</h3>
+          <div class="poll-preview-bars">
+            <div class="bar-row">
+              <span>5–10 hrs</span>
+              <div class="bar-track"><div class="bar-fill" style="width:44%"></div></div>
+              <span>44%</span>
+            </div>
+            <div class="bar-row">
+              <span>10–15 hrs</span>
+              <div class="bar-track"><div class="bar-fill" style="width:33%"></div></div>
+              <span>33%</span>
+            </div>
+          </div>
+          <a href="poll.html" class="vote-link">Vote Now →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-icon">◈</span>
+          <span>Course<strong>Hub</strong></span>
+          <p>HKMU — Web Application Design &amp; Development</p>
+        </div>
+        <div class="footer-links">
+          <strong>Platform</strong>
+          <a href="index.html">Home</a>
+          <a href="lecture.html">Lectures</a>
+          <a href="poll.html">Polls</a>
+          <a href="history.html">My History</a>
+        </div>
+        <div class="footer-links">
+          <strong>Account</strong>
+          <a href="login.html">Sign In</a>
+          <a href="register.html">Register</a>
+          <a href="#">Profile</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 CourseHub · COMP 3800SEF Group Project · Built with Spring Boot 3 &amp; Jakarta EE</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleLang(btn) {
+      const en = btn.querySelector('.lang-en');
+      const zh = btn.querySelector('.lang-zh');
+      if (en.style.display === 'none') {
+        en.style.display = ''; zh.style.display = 'none';
+      } else {
+        en.style.display = 'none'; zh.style.display = '';
+      }
+    }
+  </script>
+</body>
+</html>

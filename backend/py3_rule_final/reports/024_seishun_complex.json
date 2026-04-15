@@ -1,0 +1,136 @@
+{
+  "slug": "024_seishun_complex",
+  "title": "青春コンプレックス",
+  "ground_truth": "/tmp/benchmark_dataset/024_seishun_complex/ground_truth.json",
+  "prediction": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/024_seishun_complex.json",
+  "ground_truth_events": 1590,
+  "prediction_events": 2552,
+  "macro_avg": {
+    "precision": 0.0647,
+    "recall": 0.0617,
+    "f1": 0.0622
+  },
+  "timing_stats": {
+    "n_matched": 456,
+    "mean_error_ms": 24.68,
+    "median_error_ms": 23.75,
+    "std_error_ms": 14.49,
+    "max_error_ms": 49.9,
+    "within_10ms_pct": 18.4,
+    "within_20ms_pct": 43.4
+  },
+  "per_instrument": {
+    "kick": {
+      "instrument": "kick",
+      "precision": 0.0171,
+      "recall": 0.0201,
+      "f1": 0.0185,
+      "tp": 9,
+      "fp": 517,
+      "fn": 438,
+      "support": 447
+    },
+    "snare": {
+      "instrument": "snare",
+      "precision": 0.0703,
+      "recall": 0.0856,
+      "f1": 0.0772,
+      "tp": 45,
+      "fp": 595,
+      "fn": 481,
+      "support": 526
+    },
+    "hihat": {
+      "instrument": "hihat",
+      "precision": 0.1065,
+      "recall": 0.0795,
+      "f1": 0.091,
+      "tp": 31,
+      "fp": 260,
+      "fn": 359,
+      "support": 390
+    }
+  },
+  "confusion_matrix": {
+    "hihat": {
+      "snare": 15,
+      "rim": 3,
+      "kick": 15,
+      "hihat": 31,
+      "ride": 1,
+      "tom_hi": 4,
+      "tom_mid": 1,
+      "__miss__": 320,
+      "tom_lo": 0
+    },
+    "kick": {
+      "hihat": 51,
+      "snare": 30,
+      "kick": 9,
+      "tom_hi": 11,
+      "ride": 3,
+      "tom_lo": 5,
+      "tom_mid": 2,
+      "rim": 2,
+      "__miss__": 334
+    },
+    "snare": {
+      "kick": 56,
+      "hihat": 55,
+      "tom_lo": 16,
+      "snare": 45,
+      "rim": 4,
+      "tom_hi": 14,
+      "tom_mid": 2,
+      "__miss__": 334,
+      "ride": 0
+    },
+    "tom_lo": {
+      "hihat": 5,
+      "tom_lo": 2,
+      "snare": 10,
+      "tom_hi": 2,
+      "kick": 1,
+      "__miss__": 42
+    },
+    "crash": {
+      "hihat": 11,
+      "snare": 19,
+      "kick": 13,
+      "ride": 2,
+      "__miss__": 74
+    },
+    "tom_hi": {
+      "tom_hi": 2,
+      "tom_lo": 2,
+      "kick": 1,
+      "hihat": 1,
+      "rim": 1,
+      "snare": 4,
+      "__miss__": 18
+    },
+    "tom_mid": {
+      "snare": 1,
+      "kick": 3,
+      "__miss__": 10,
+      "hihat": 0
+    },
+    "ride": {
+      "rim": 1,
+      "__miss__": 2,
+      "kick": 0,
+      "snare": 0,
+      "hihat": 0
+    },
+    "__fa__": {
+      "kick": 428,
+      "hihat": 137,
+      "snare": 516,
+      "tom_hi": 327,
+      "tom_mid": 334,
+      "rim": 27,
+      "tom_lo": 312,
+      "ride": 15
+    }
+  }
+}

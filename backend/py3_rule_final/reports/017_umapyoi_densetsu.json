@@ -1,0 +1,129 @@
+{
+  "slug": "017_umapyoi_densetsu",
+  "title": "うまぴょい伝説",
+  "ground_truth": "/tmp/benchmark_dataset/017_umapyoi_densetsu/ground_truth.json",
+  "prediction": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/017_umapyoi_densetsu.json",
+  "ground_truth_events": 1905,
+  "prediction_events": 2036,
+  "macro_avg": {
+    "precision": 0.212,
+    "recall": 0.102,
+    "f1": 0.1282
+  },
+  "timing_stats": {
+    "n_matched": 888,
+    "mean_error_ms": 6.81,
+    "median_error_ms": 5.2,
+    "std_error_ms": 6.88,
+    "max_error_ms": 49.7,
+    "within_10ms_pct": 78.7,
+    "within_20ms_pct": 95.5
+  },
+  "per_instrument": {
+    "kick": {
+      "instrument": "kick",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 114,
+      "fn": 549,
+      "support": 549
+    },
+    "snare": {
+      "instrument": "snare",
+      "precision": 0.0418,
+      "recall": 0.0772,
+      "f1": 0.0542,
+      "tp": 23,
+      "fp": 527,
+      "fn": 275,
+      "support": 298
+    },
+    "hihat": {
+      "instrument": "hihat",
+      "precision": 0.5941,
+      "recall": 0.2288,
+      "f1": 0.3303,
+      "tp": 202,
+      "fp": 138,
+      "fn": 681,
+      "support": 883
+    }
+  },
+  "confusion_matrix": {
+    "hihat": {
+      "tom_mid": 286,
+      "hihat": 202,
+      "rim": 5,
+      "snare": 106,
+      "ride": 9,
+      "tom_hi": 5,
+      "tom_lo": 36,
+      "kick": 7,
+      "__miss__": 227
+    },
+    "kick": {
+      "hihat": 40,
+      "snare": 27,
+      "tom_hi": 8,
+      "tom_mid": 11,
+      "tom_lo": 6,
+      "rim": 5,
+      "ride": 6,
+      "__miss__": 446,
+      "kick": 0
+    },
+    "crash": {
+      "hihat": 11,
+      "tom_mid": 11,
+      "snare": 8,
+      "rim": 1,
+      "__miss__": 70,
+      "kick": 0
+    },
+    "snare": {
+      "tom_mid": 16,
+      "tom_hi": 7,
+      "rim": 1,
+      "hihat": 12,
+      "snare": 23,
+      "tom_lo": 7,
+      "kick": 2,
+      "__miss__": 230,
+      "ride": 0
+    },
+    "tom_hi": {
+      "hihat": 3,
+      "snare": 3,
+      "tom_mid": 7,
+      "tom_lo": 2,
+      "ride": 1,
+      "kick": 1,
+      "__miss__": 12
+    },
+    "tom_lo": {
+      "tom_mid": 3,
+      "snare": 3,
+      "hihat": 4,
+      "kick": 1,
+      "__miss__": 30
+    },
+    "tom_mid": {
+      "snare": 2,
+      "__miss__": 2,
+      "kick": 0,
+      "hihat": 0
+    },
+    "__fa__": {
+      "snare": 378,
+      "tom_lo": 187,
+      "kick": 103,
+      "tom_hi": 124,
+      "tom_mid": 222,
+      "rim": 61,
+      "hihat": 68,
+      "ride": 5
+    }
+  }
+}

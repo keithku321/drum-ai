@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In — CourseHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="auth-body">
+
+  <div class="auth-container">
+    <div class="auth-left">
+      <a href="index.html" class="logo auth-logo">
+        <span class="logo-icon">◈</span>
+        <span>Course<strong>Hub</strong></span>
+      </a>
+      <div class="auth-left-content">
+        <h2>Welcome<br/>back.</h2>
+        <p>Sign in to access lectures, participate in polls, and engage with the course community.</p>
+        <div class="auth-feature-list">
+          <div class="auth-feature">
+            <span class="af-icon">📖</span>
+            <span>Access all course lectures &amp; materials</span>
+          </div>
+          <div class="auth-feature">
+            <span class="af-icon">🗳️</span>
+            <span>Participate in polls &amp; track your votes</span>
+          </div>
+          <div class="auth-feature">
+            <span class="af-icon">💬</span>
+            <span>Comment and engage with classmates</span>
+          </div>
+        </div>
+      </div>
+      <div class="auth-left-footer">HKMU · COMP 3800SEF · Spring 2025</div>
+    </div>
+
+    <div class="auth-right">
+      <div class="auth-form-wrap">
+        <h1 class="auth-title">Sign In</h1>
+        <p class="auth-alt-link">No account? <a href="register.html">Register here →</a></p>
+
+        <div class="alert-error" id="loginError" style="display:none">
+          ❌ Invalid username or password. Please try again.
+        </div>
+
+        <form class="auth-form" onsubmit="handleLogin(event)">
+          <div class="form-group">
+            <label class="form-label">Username</label>
+            <input type="text" class="form-field" placeholder="e.g. student_a" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Password</label>
+            <div class="password-wrap">
+              <input type="password" class="form-field" placeholder="••••••••" id="pwdField" required />
+              <button type="button" class="toggle-pwd" onclick="togglePwd()">👁</button>
+            </div>
+          </div>
+          <div class="form-check-row">
+            <label class="check-label">
+              <input type="checkbox" /> Remember me
+            </label>
+          </div>
+          <button type="submit" class="btn-primary auth-submit-btn">Sign In →</button>
+        </form>
+
+        <div class="auth-divider">Demo Accounts</div>
+        <div class="demo-accounts">
+          <div class="demo-account" onclick="fillDemo('teacher','admin123')">
+            <span class="da-role teacher">Teacher</span>
+            <code>teacher / admin123</code>
+          </div>
+          <div class="demo-account" onclick="fillDemo('student_a','student123')">
+            <span class="da-role student">Student</span>
+            <code>student_a / student123</code>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function handleLogin(e) {
+      e.preventDefault();
+      const inputs = e.target.querySelectorAll('input[type=text], input[type=password]');
+      const user = inputs[0].value, pwd = inputs[1].value;
+      const valid = (user === 'teacher' && pwd === 'admin123') || (user === 'student_a' && pwd === 'student123');
+      if (valid) {
+        window.location.href = 'index.html';
+      } else {
+        document.getElementById('loginError').style.display = 'block';
+      }
+    }
+    function togglePwd() {
+      const f = document.getElementById('pwdField');
+      f.type = f.type === 'password' ? 'text' : 'password';
+    }
+    function fillDemo(u, p) {
+      document.querySelector('input[type=text]').value = u;
+      document.getElementById('pwdField').value = p;
+    }
+  </script>
+</body>
+</html>

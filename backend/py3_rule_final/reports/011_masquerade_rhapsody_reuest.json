@@ -1,0 +1,146 @@
+{
+  "slug": "011_masquerade_rhapsody_reuest",
+  "title": "Masuerade Rhapsody Reuest",
+  "ground_truth": "/tmp/benchmark_dataset/011_masquerade_rhapsody_reuest/ground_truth.json",
+  "prediction": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/011_masquerade_rhapsody_reuest.json",
+  "ground_truth_events": 1965,
+  "prediction_events": 2479,
+  "macro_avg": {
+    "precision": 0.1785,
+    "recall": 0.107,
+    "f1": 0.1081
+  },
+  "timing_stats": {
+    "n_matched": 1005,
+    "mean_error_ms": 36.27,
+    "median_error_ms": 39.3,
+    "std_error_ms": 11.94,
+    "max_error_ms": 50.0,
+    "within_10ms_pct": 5.2,
+    "within_20ms_pct": 10.1
+  },
+  "per_instrument": {
+    "kick": {
+      "instrument": "kick",
+      "precision": 0.3761,
+      "recall": 0.0931,
+      "f1": 0.1493,
+      "tp": 88,
+      "fp": 146,
+      "fn": 857,
+      "support": 945
+    },
+    "snare": {
+      "instrument": "snare",
+      "precision": 0.051,
+      "recall": 0.1333,
+      "f1": 0.0738,
+      "tp": 50,
+      "fp": 930,
+      "fn": 325,
+      "support": 375
+    },
+    "hihat": {
+      "instrument": "hihat",
+      "precision": 0.1085,
+      "recall": 0.0946,
+      "f1": 0.1011,
+      "tp": 14,
+      "fp": 115,
+      "fn": 134,
+      "support": 148
+    }
+  },
+  "confusion_matrix": {
+    "crash": {
+      "snare": 22,
+      "kick": 9,
+      "hihat": 6,
+      "tom_mid": 2,
+      "rim": 1,
+      "tom_lo": 2,
+      "tom_hi": 5,
+      "__miss__": 34
+    },
+    "tom_mid": {
+      "snare": 17,
+      "kick": 8,
+      "tom_hi": 8,
+      "tom_mid": 12,
+      "__miss__": 26,
+      "hihat": 0
+    },
+    "kick": {
+      "snare": 260,
+      "kick": 88,
+      "tom_hi": 26,
+      "hihat": 43,
+      "tom_mid": 16,
+      "ride": 3,
+      "tom_lo": 32,
+      "rim": 4,
+      "__miss__": 473
+    },
+    "tom_hi": {
+      "snare": 14,
+      "kick": 7,
+      "tom_mid": 1,
+      "hihat": 2,
+      "tom_hi": 2,
+      "ride": 1,
+      "tom_lo": 1,
+      "__miss__": 22
+    },
+    "tom_lo": {
+      "tom_hi": 15,
+      "snare": 18,
+      "tom_mid": 3,
+      "kick": 6,
+      "hihat": 1,
+      "tom_lo": 1,
+      "__miss__": 18
+    },
+    "snare": {
+      "tom_mid": 57,
+      "snare": 50,
+      "tom_hi": 41,
+      "kick": 26,
+      "tom_lo": 8,
+      "rim": 4,
+      "hihat": 3,
+      "ride": 6,
+      "__miss__": 180
+    },
+    "ride": {
+      "tom_hi": 4,
+      "snare": 38,
+      "tom_mid": 13,
+      "kick": 12,
+      "ride": 5,
+      "hihat": 13,
+      "tom_lo": 3,
+      "__miss__": 145
+    },
+    "hihat": {
+      "snare": 40,
+      "tom_hi": 15,
+      "tom_lo": 6,
+      "hihat": 14,
+      "kick": 7,
+      "ride": 2,
+      "rim": 2,
+      "__miss__": 62,
+      "tom_mid": 0
+    },
+    "__fa__": {
+      "snare": 521,
+      "rim": 57,
+      "tom_hi": 278,
+      "tom_mid": 395,
+      "hihat": 47,
+      "kick": 71,
+      "tom_lo": 99,
+      "ride": 6
+    }
+  }
+}

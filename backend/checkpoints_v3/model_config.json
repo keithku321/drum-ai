@@ -1,0 +1,12 @@
+{
+  "n_mels": 84,
+  "n_classes": 4,
+  "seq_len": 25,
+  "hop_length": 512,
+  "instruments": [
+    "kick",
+    "snare",
+    "hihat_closed",
+    "hihat_open"
+  ]
+}

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Polls — CourseHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">◈</span>
+        <span>Course<strong>Hub</strong></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="lecture.html">Lectures</a>
+        <a href="poll.html" class="active">Polls</a>
+        <a href="history.html">History</a>
+      </div>
+      <div class="nav-actions">
+        <button class="lang-btn" onclick="toggleLang(this)">
+          <span class="lang-en">中文</span>
+          <span class="lang-zh" style="display:none">English</span>
+        </button>
+        <span class="user-pill">👤 student_a</span>
+        <a href="#" class="btn-outline btn-sm">Log Out</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="lecture-tag-lg">Polls</div>
+      <h1 class="page-title">Course Polls</h1>
+      <p class="page-subtitle">Share your opinion and see how your classmates responded. You can change your vote at any time.</p>
+    </div>
+  </section>
+
+  <div class="container polls-page-layout">
+
+    <!-- POLL 1 - Already voted -->
+    <div class="poll-card voted" id="poll1">
+      <div class="poll-card-header">
+        <div class="poll-status-wrap">
+          <span class="poll-status active">Live</span>
+          <span class="poll-total">32 total votes</span>
+        </div>
+        <div class="poll-actions-teacher">
+          <button class="teacher-action-btn danger btn-xs">🗑 Delete Poll</button>
+        </div>
+      </div>
+
+      <h2 class="poll-card-question">Which backend framework do you prefer for this project?</h2>
+      <p class="poll-voted-notice">✅ You voted for: <strong>Spring Boot</strong> — <a href="#" onclick="changeVote(1,event)">Change vote</a></p>
+
+      <div class="poll-options" id="options1">
+        <div class="poll-result-row">
+          <div class="result-label">
+            <span class="opt-letter">A</span>
+            <span>Spring Boot</span>
+            <span class="result-pct winner">65%</span>
+          </div>
+          <div class="result-bar-track">
+            <div class="result-bar-fill winner" style="width:65%"></div>
+          </div>
+          <span class="result-count">21 votes</span>
+        </div>
+        <div class="poll-result-row">
+          <div class="result-label">
+            <span class="opt-letter">B</span>
+            <span>Quarkus</span>
+            <span class="result-pct">15%</span>
+          </div>
+          <div class="result-bar-track">
+            <div class="result-bar-fill" style="width:15%"></div>
+          </div>
+          <span class="result-count">5 votes</span>
+        </div>
+        <div class="poll-result-row">
+          <div class="result-label">
+            <span class="opt-letter">C</span>
+            <span>Micronaut</span>
+            <span class="result-pct">9%</span>
+          </div>
+          <div class="result-bar-track">
+            <div class="result-bar-fill" style="width:9%"></div>
+          </div>
+          <span class="result-count">3 votes</span>
+        </div>
+        <div class="poll-result-row">
+          <div class="result-label">
+            <span class="opt-letter">D</span>
+            <span>Jakarta EE (standalone)</span>
+            <span class="result-pct">6%</span>
+          </div>
+          <div class="result-bar-track">
+            <div class="result-bar-fill" style="width:6%"></div>
+          </div>
+          <span class="result-count">2 votes</span>
+        </div>
+        <div class="poll-result-row">
+          <div class="result-label">
+            <span class="opt-letter">E</span>
+            <span>Other / No preference</span>
+            <span class="result-pct">3%</span>
+          </div>
+          <div class="result-bar-track">
+            <div class="result-bar-fill" style="width:3%"></div>
+          </div>
+          <span class="result-count">1 vote</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- POLL 2 - Not yet voted -->
+    <div class="poll-card" id="poll2">
+      <div class="poll-card-header">
+        <div class="poll-status-wrap">
+          <span class="poll-status active">Live</span>
+          <span class="poll-total">18 total votes</span>
+        </div>
+        <div class="poll-actions-teacher">
+          <button class="teacher-action-btn danger btn-xs">🗑 Delete Poll</button>
+        </div>
+      </div>
+
+      <h2 class="poll-card-question">How many hours per week do you spend on this course's coursework?</h2>
+      <p class="poll-invite">Cast your vote below:</p>
+
+      <form class="poll-vote-form" onsubmit="submitVote(2, event)">
+        <label class="poll-option-label">
+          <input type="radio" name="poll2" value="A" />
+          <span class="opt-letter">A</span>
+          <span>Less than 5 hours</span>
+        </label>
+        <label class="poll-option-label">
+          <input type="radio" name="poll2" value="B" />
+          <span class="opt-letter">B</span>
+          <span>5–10 hours</span>
+        </label>
+        <label class="poll-option-label">
+          <input type="radio" name="poll2" value="C" />
+          <span class="opt-letter">C</span>
+          <span>10–15 hours</span>
+        </label>
+        <label class="poll-option-label">
+          <input type="radio" name="poll2" value="D" />
+          <span class="opt-letter">D</span>
+          <span>15–20 hours</span>
+        </label>
+        <label class="poll-option-label">
+          <input type="radio" name="poll2" value="E" />
+          <span class="opt-letter">E</span>
+          <span>More than 20 hours</span>
+        </label>
+        <button type="submit" class="btn-primary vote-submit-btn">Submit Vote</button>
+      </form>
+    </div>
+
+    <!-- POLL 3 - Closed -->
+    <div class="poll-card closed-poll" id="poll3">
+      <div class="poll-card-header">
+        <div class="poll-status-wrap">
+          <span class="poll-status closed">Closed</span>
+          <span class="poll-total">41 total votes</span>
+        </div>
+      </div>
+
+      <h2 class="poll-card-question">Which IDE do you use primarily for this course?</h2>
+      <p class="poll-voted-notice">Poll closed · You voted: <strong>IntelliJ IDEA</strong></p>
+
+      <div class="poll-options">
+        <div class="poll-result-row">
+          <div class="result-label">
+            <span class="opt-letter">A</span>
+            <span>IntelliJ IDEA</span>
+            <span class="result-pct winner">73%</span>
+          </div>
+          <div class="result-bar-track">
+            <div class="result-bar-fill winner" style="width:73%"></div>
+          </div>
+          <span class="result-count">30 votes</span>
+        </div>
+        <div class="poll-result-row">
+          <div class="result-label">
+            <span class="opt-letter">B</span>
+            <span>Eclipse</span>
+            <span class="result-pct">12%</span>
+          </div>
+          <div class="result-bar-track">
+            <div class="result-bar-fill" style="width:12%"></div>
+          </div>
+          <span class="result-count">5 votes</span>
+        </div>
+        <div class="poll-result-row">
+          <div class="result-label">
+            <span class="opt-letter">C</span>
+            <span>VS Code</span>
+            <span class="result-pct">10%</span>
+          </div>
+          <div class="result-bar-track">
+            <div class="result-bar-fill" style="width:10%"></div>
+          </div>
+          <span class="result-count">4 votes</span>
+        </div>
+        <div class="poll-result-row">
+          <div class="result-label">
+            <span class="opt-letter">D</span>
+            <span>NetBeans</span>
+            <span class="result-pct">5%</span>
+          </div>
+          <div class="result-bar-track">
+            <div class="result-bar-fill" style="width:5%"></div>
+          </div>
+          <span class="result-count">2 votes</span>
+        </div>
+        <div class="poll-result-row">
+          <div class="result-label">
+            <span class="opt-letter">E</span>
+            <span>Other</span>
+            <span class="result-pct">0%</span>
+          </div>
+          <div class="result-bar-track">
+            <div class="result-bar-fill" style="width:0%"></div>
+          </div>
+          <span class="result-count">0 votes</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- TEACHER: Add Poll -->
+    <div class="poll-card add-poll-card">
+      <h3>➕ Create New Poll</h3>
+      <p>Add a new poll with exactly 5 options for students to vote on.</p>
+      <button class="btn-primary" onclick="document.getElementById('newPollForm').style.display='block';this.style.display='none'">
+        Create Poll
+      </button>
+      <form id="newPollForm" class="new-poll-form" style="display:none" onsubmit="createPoll(event)">
+        <input type="text" class="form-field" placeholder="Poll question..." />
+        <input type="text" class="form-field" placeholder="Option A" />
+        <input type="text" class="form-field" placeholder="Option B" />
+        <input type="text" class="form-field" placeholder="Option C" />
+        <input type="text" class="form-field" placeholder="Option D" />
+        <input type="text" class="form-field" placeholder="Option E" />
+        <div style="display:flex;gap:0.5rem">
+          <button type="submit" class="btn-primary btn-sm">Publish Poll</button>
+          <button type="button" class="btn-outline btn-sm" onclick="document.getElementById('newPollForm').style.display='none';document.querySelector('.add-poll-card .btn-primary').style.display=''">Cancel</button>
+        </div>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0">
+        <span>© 2025 CourseHub · COMP 3800SEF Group Project</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleLang(btn) {
+      const en = btn.querySelector('.lang-en');
+      const zh = btn.querySelector('.lang-zh');
+      if (en.style.display === 'none') {
+        en.style.display = ''; zh.style.display = 'none';
+      } else {
+        en.style.display = 'none'; zh.style.display = '';
+      }
+    }
+
+    function submitVote(pollId, e) {
+      e.preventDefault();
+      const form = e.target;
+      const sel = form.querySelector('input[type=radio]:checked');
+      if (!sel) { alert('Please select an option.'); return; }
+      const card = document.getElementById('poll' + pollId);
+      card.classList.add('voted');
+      const optMap = {A:'Less than 5 hours',B:'5–10 hours',C:'10–15 hours',D:'15–20 hours',E:'More than 20 hours'};
+      form.innerHTML = `
+        <p class="poll-voted-notice" style="margin-top:0">✅ You voted for: <strong>${optMap[sel.value]}</strong> — <a href="#" onclick="return false">Change vote</a></p>
+        <div class="poll-options">
+          ${renderBars(sel.value)}
+        </div>`;
+    }
+
+    function renderBars(choice) {
+      const data = [{l:'Less than 5 hours',v:2},{l:'5–10 hours',v:8},{l:'10–15 hours',v:6},{l:'15–20 hours',v:3},{l:'More than 20 hours',v:1}];
+      const opts = 'ABCDE';
+      const total = data.reduce((s,d)=>s+d.v,0)+1;
+      return data.map((d,i) => {
+        const pct = Math.round((d.v + (opts[i] === choice ? 1 : 0)) / total * 100);
+        return `<div class="poll-result-row">
+          <div class="result-label"><span class="opt-letter">${opts[i]}</span><span>${d.l}</span><span class="result-pct ${opts[i]===choice?'winner':''}">${pct}%</span></div>
+          <div class="result-bar-track"><div class="result-bar-fill ${opts[i]===choice?'winner':''}" style="width:${pct}%"></div></div>
+          <span class="result-count">${d.v + (opts[i]===choice?1:0)} votes</span>
+        </div>`;
+      }).join('');
+    }
+
+    function changeVote(pollId, e) {
+      e.preventDefault();
+      const card = document.getElementById('poll' + pollId);
+      card.classList.remove('voted');
+      const opts = document.getElementById('options' + pollId);
+      opts.innerHTML = `
+        <form class="poll-vote-form" onsubmit="submitVote(${pollId}, event)">
+          ${['Spring Boot','Quarkus','Micronaut','Jakarta EE (standalone)','Other / No preference'].map((o,i)=>`
+          <label class="poll-option-label"><input type="radio" name="poll${pollId}" value="${'ABCDE'[i]}"/><span class="opt-letter">${'ABCDE'[i]}</span><span>${o}</span></label>`).join('')}
+          <button type="submit" class="btn-primary vote-submit-btn">Update Vote</button>
+        </form>`;
+      card.querySelector('.poll-voted-notice').remove();
+    }
+
+    function createPoll(e) {
+      e.preventDefault();
+      alert('Poll published! (In production, this would POST to /course/polls/create)');
+      e.target.reset();
+      document.getElementById('newPollForm').style.display='none';
+    }
+  </script>
+</body>
+</html>

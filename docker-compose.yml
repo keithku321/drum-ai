@@ -1,0 +1,71 @@
+services:
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
+    restart: unless-stopped
+
+  api:
+    build: ./backend
+    ports: ["8000:8000"]
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      UPLOAD_DIR: /tmp/uploads
+      WORK_DIR: /tmp/work
+      NVIDIA_VISIBLE_DEVICES: all
+      NVIDIA_DRIVER_CAPABILITIES: compute,utility
+      LD_LIBRARY_PATH: /usr/local/lib/python3.11/site-packages/nvidia/npp/lib:/usr/local/lib/python3.11/site-packages/nvidia/cublas/lib:/usr/local/lib/python3.11/site-packages/nvidia/cudnn/lib:/usr/local/lib/python3.11/site-packages/nvidia/cuda_runtime/lib
+    volumes:
+      - ./backend:/backend
+      - drum_ai_uploads:/tmp/uploads
+      - drum_ai_work:/tmp/work
+      - drum_ai_tmp:/tmp/scratch    # persists combined_training, benchmark_dataset, activation caches
+    depends_on: [redis]
+    restart: unless-stopped
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+  worker:
+    build: ./backend
+    command: celery -A celery_worker worker --loglevel=info --concurrency=2
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      UPLOAD_DIR: /tmp/uploads
+      WORK_DIR: /tmp/work
+      NVIDIA_VISIBLE_DEVICES: all
+      NVIDIA_DRIVER_CAPABILITIES: compute,utility
+      LD_LIBRARY_PATH: /usr/local/lib/python3.11/site-packages/nvidia/npp/lib:/usr/local/lib/python3.11/site-packages/nvidia/cublas/lib:/usr/local/lib/python3.11/site-packages/nvidia/cudnn/lib:/usr/local/lib/python3.11/site-packages/nvidia/cuda_runtime/lib
+    volumes:
+      - ./backend:/backend
+      - drum_ai_uploads:/tmp/uploads
+      - drum_ai_work:/tmp/work
+      - drum_ai_tmp:/tmp/scratch
+    depends_on: [redis]
+    restart: unless-stopped
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+  frontend:
+    image: node:20-alpine
+    working_dir: /app
+    volumes:
+      - ./frontend:/app
+    ports: ["5173:5173"]
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0"
+    environment:
+      VITE_API_URL: http://localhost:8000
+    depends_on: [api]
+
+volumes:
+  drum_ai_uploads:
+  drum_ai_work:
+  drum_ai_tmp:

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lecture — CourseHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">◈</span>
+        <span>Course<strong>Hub</strong></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="lecture.html" class="active">Lectures</a>
+        <a href="poll.html">Polls</a>
+        <a href="history.html">History</a>
+      </div>
+      <div class="nav-actions">
+        <button class="lang-btn" onclick="toggleLang(this)">
+          <span class="lang-en">中文</span>
+          <span class="lang-zh" style="display:none">English</span>
+        </button>
+        <span class="user-pill">👤 student_a</span>
+        <a href="#" class="btn-outline btn-sm">Log Out</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <span><a href="index.html">Home</a></span>
+      <span class="bc-sep">›</span>
+      <span><a href="index.html">Lectures</a></span>
+      <span class="bc-sep">›</span>
+      <span class="bc-current">Spring Security &amp; RBAC</span>
+    </div>
+  </div>
+
+  <!-- PAGE HEADER -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="lecture-tag-lg">Lecture 02 · Security</div>
+      <h1 class="page-title">Spring Security &amp; RBAC</h1>
+      <p class="page-subtitle">
+        Comprehensive guide to authentication, authorization, and role-based access control in Spring Boot 3 applications using jakarta.* packages.
+      </p>
+      <div class="lecture-meta-row">
+        <span>👨‍🏫 Prof. Chan Wei Ming</span>
+        <span>📅 12 Mar 2025</span>
+        <span>💬 8 comments</span>
+        <span>📄 5 materials</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="content-layout container">
+
+    <!-- MAIN CONTENT -->
+    <main class="main-col">
+
+      <!-- SUMMARY -->
+      <div class="content-card">
+        <h2 class="card-title">📋 Lecture Summary</h2>
+        <div class="prose">
+          <p>This lecture covers the fundamentals of securing Spring Boot 3 applications. We explore the new <code>SecurityFilterChain</code> bean-based configuration (replacing the deprecated <code>WebSecurityConfigurerAdapter</code>), and implement a complete role-based access control system.</p>
+
+          <h4>Key Topics</h4>
+          <ul>
+            <li>Configuring <code>HttpSecurity</code> with role-based URL restrictions</li>
+            <li>Custom <code>UserDetailsService</code> backed by JPA</li>
+            <li>Password encoding with <code>BCryptPasswordEncoder</code></li>
+            <li>Remember-me and session management</li>
+            <li>CSRF protection and stateless APIs</li>
+          </ul>
+
+          <h4>Lab Connection</h4>
+          <p>This lecture directly supports Lab 7 and Lab 10 assignments, specifically the <code>ConcurrentHashMap</code> thread-safety patterns and POST-Redirect-GET using <code>RedirectView</code>.</p>
+
+          <div class="callout callout-info">
+            <strong>⚠️ Note:</strong> Ensure you use <code>jakarta.servlet.*</code> packages throughout — <code>javax.*</code> is deprecated in Jakarta EE 9+.
+          </div>
+        </div>
+      </div>
+
+      <!-- MATERIALS DOWNLOAD -->
+      <div class="content-card">
+        <h2 class="card-title">📥 Course Materials</h2>
+        <div class="materials-list">
+
+          <div class="material-row">
+            <div class="material-icon pdf">PDF</div>
+            <div class="material-info">
+              <strong>Lecture 02 Slides</strong>
+              <span>Spring Security Deep Dive · 2.4 MB</span>
+            </div>
+            <a href="#" class="download-btn" onclick="return false;">
+              ↓ Download
+            </a>
+          </div>
+
+          <div class="material-row">
+            <div class="material-icon zip">ZIP</div>
+            <div class="material-info">
+              <strong>Lab 07 Starter Code</strong>
+              <span>SecurityConfig.java skeleton · 18 KB</span>
+            </div>
+            <a href="#" class="download-btn" onclick="return false;">
+              ↓ Download
+            </a>
+          </div>
+
+          <div class="material-row">
+            <div class="material-icon pdf">PDF</div>
+            <div class="material-info">
+              <strong>RBAC Reference Sheet</strong>
+              <span>Role hierarchy cheatsheet · 0.8 MB</span>
+            </div>
+            <a href="#" class="download-btn" onclick="return false;">
+              ↓ Download
+            </a>
+          </div>
+
+          <div class="material-row">
+            <div class="material-icon doc">DOC</div>
+            <div class="material-info">
+              <strong>Assignment 02 Brief</strong>
+              <span>Secure course portal requirements · 1.1 MB</span>
+            </div>
+            <a href="#" class="download-btn" onclick="return false;">
+              ↓ Download
+            </a>
+          </div>
+
+          <div class="material-row">
+            <div class="material-icon zip">ZIP</div>
+            <div class="material-info">
+              <strong>Sample Project Solution</strong>
+              <span>Completed Lab 07 reference · 45 KB</span>
+            </div>
+            <a href="#" class="download-btn teacher-only" onclick="return false;">
+              🔒 Teacher Only
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Teacher Upload -->
+        <div class="upload-area" id="uploadArea">
+          <div class="upload-icon">⬆️</div>
+          <p><strong>Upload New Material</strong></p>
+          <p class="upload-hint">Drag &amp; drop or click to select — max 50 MB</p>
+          <input type="file" id="fileInput" style="display:none" />
+          <button class="btn-primary btn-sm" onclick="document.getElementById('fileInput').click()">Choose File</button>
+        </div>
+      </div>
+
+      <!-- COMMENTS -->
+      <div class="content-card">
+        <h2 class="card-title">💬 Comments <span class="count-badge">8</span></h2>
+
+        <!-- Comment Form -->
+        <form class="comment-form" onsubmit="addComment(event)">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%236c63ff'/%3E%3Ctext x='20' y='26' text-anchor='middle' fill='white' font-size='16' font-family='DM Sans'%3ES%3C/text%3E%3C/svg%3E" alt="avatar" class="comment-avatar" />
+          <div class="comment-input-wrap">
+            <textarea class="comment-textarea" placeholder="Share your thoughts or questions..." rows="3"></textarea>
+            <button type="submit" class="btn-primary btn-sm">Post Comment</button>
+          </div>
+        </form>
+
+        <!-- Comments List -->
+        <div class="comments-list" id="commentsList">
+
+          <div class="comment-item">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23ff6b6b'/%3E%3Ctext x='20' y='26' text-anchor='middle' fill='white' font-size='16' font-family='DM Sans'%3EA%3C/text%3E%3C/svg%3E" alt="avatar" class="comment-avatar" />
+            <div class="comment-body">
+              <div class="comment-header">
+                <strong>Alice Wong</strong>
+                <span class="comment-role student">Student</span>
+                <span class="comment-time">2 hours ago</span>
+              </div>
+              <p>The difference between <code>antMatchers</code> (deprecated) and <code>requestMatchers</code> in Spring Boot 3 was really confusing at first. The slides clarified it well!</p>
+            </div>
+          </div>
+
+          <div class="comment-item">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23f6a623'/%3E%3Ctext x='20' y='26' text-anchor='middle' fill='white' font-size='16' font-family='DM Sans'%3EP%3C/text%3E%3C/svg%3E" alt="avatar" class="comment-avatar" />
+            <div class="comment-body">
+              <div class="comment-header">
+                <strong>Prof. Chan</strong>
+                <span class="comment-role teacher">Teacher</span>
+                <span class="comment-time">1 hour ago</span>
+                <button class="delete-btn">🗑</button>
+              </div>
+              <p>Good observation Alice! Remember that <code>requestMatchers</code> is more flexible as it supports both Ant patterns and MVC path matchers. Always prefer it in new projects.</p>
+            </div>
+          </div>
+
+          <div class="comment-item">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%2300b894'/%3E%3Ctext x='20' y='26' text-anchor='middle' fill='white' font-size='16' font-family='DM Sans'%3EB%3C/text%3E%3C/svg%3E" alt="avatar" class="comment-avatar" />
+            <div class="comment-body">
+              <div class="comment-header">
+                <strong>Ben Lau</strong>
+                <span class="comment-role student">Student</span>
+                <span class="comment-time">45 min ago</span>
+                <button class="edit-btn">✏️</button>
+              </div>
+              <p>For the lab, do we need to implement the remember-me functionality or is the session-based auth enough?</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </main>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar-col">
+
+      <!-- Navigation -->
+      <div class="sidebar-card">
+        <h3 class="sidebar-title">All Lectures</h3>
+        <ul class="lecture-nav">
+          <li><a href="#"><span class="lnum">01</span> Intro to Spring Boot</a></li>
+          <li class="active"><a href="#"><span class="lnum">02</span> Security &amp; RBAC</a></li>
+          <li><a href="#"><span class="lnum">03</span> JPA &amp; H2 Database</a></li>
+          <li><a href="#"><span class="lnum">04</span> JSP &amp; JSTL</a></li>
+          <li><a href="#"><span class="lnum">05</span> File Upload/Download</a></li>
+          <li><a href="#"><span class="lnum">06</span> PRG Patterns</a></li>
+        </ul>
+      </div>
+
+      <!-- Active Polls -->
+      <div class="sidebar-card">
+        <h3 class="sidebar-title">Active Polls</h3>
+        <div class="sidebar-poll">
+          <p>Which backend framework do you prefer?</p>
+          <a href="poll.html" class="btn-primary btn-sm" style="width:100%;text-align:center;">Vote Now</a>
+        </div>
+      </div>
+
+      <!-- Teacher Panel -->
+      <div class="sidebar-card teacher-panel">
+        <h3 class="sidebar-title">🔑 Teacher Actions</h3>
+        <button class="teacher-action-btn">+ Add Lecture</button>
+        <button class="teacher-action-btn">+ Add Material</button>
+        <button class="teacher-action-btn danger">🗑 Delete Lecture</button>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0">
+        <span>© 2025 CourseHub · COMP 3800SEF Group Project</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleLang(btn) {
+      const en = btn.querySelector('.lang-en');
+      const zh = btn.querySelector('.lang-zh');
+      if (en.style.display === 'none') {
+        en.style.display = ''; zh.style.display = 'none';
+      } else {
+        en.style.display = 'none'; zh.style.display = '';
+      }
+    }
+    function addComment(e) {
+      e.preventDefault();
+      const ta = e.target.querySelector('textarea');
+      if (!ta.value.trim()) return;
+      const list = document.getElementById('commentsList');
+      const div = document.createElement('div');
+      div.className = 'comment-item new-comment';
+      div.innerHTML = `
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%236c63ff'/%3E%3Ctext x='20' y='26' text-anchor='middle' fill='white' font-size='16' font-family='DM Sans'%3ES%3C/text%3E%3C/svg%3E" alt="avatar" class="comment-avatar">
+        <div class="comment-body">
+          <div class="comment-header">
+            <strong>student_a</strong>
+            <span class="comment-role student">Student</span>
+            <span class="comment-time">just now</span>
+            <button class="edit-btn">✏️</button>
+          </div>
+          <p>${ta.value}</p>
+        </div>`;
+      list.prepend(div);
+      ta.value = '';
+    }
+
+    // Drag and drop styling
+    const ua = document.getElementById('uploadArea');
+    ['dragover','dragleave','drop'].forEach(ev => {
+      ua.addEventListener(ev, e => {
+        e.preventDefault();
+        ua.classList.toggle('drag-over', ev === 'dragover');
+      });
+    });
+  </script>
+</body>
+</html>

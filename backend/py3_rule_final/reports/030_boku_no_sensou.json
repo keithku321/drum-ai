@@ -1,0 +1,125 @@
+{
+  "slug": "030_boku_no_sensou",
+  "title": "僕の戦争",
+  "ground_truth": "/tmp/benchmark_dataset/030_boku_no_sensou/ground_truth.json",
+  "prediction": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/030_boku_no_sensou.json",
+  "ground_truth_events": 471,
+  "prediction_events": 1050,
+  "macro_avg": {
+    "precision": 0.1418,
+    "recall": 0.124,
+    "f1": 0.1219
+  },
+  "timing_stats": {
+    "n_matched": 140,
+    "mean_error_ms": 30.44,
+    "median_error_ms": 33.05,
+    "std_error_ms": 13.68,
+    "max_error_ms": 49.9,
+    "within_10ms_pct": 10.7,
+    "within_20ms_pct": 22.9
+  },
+  "per_instrument": {
+    "kick": {
+      "instrument": "kick",
+      "precision": 0.0063,
+      "recall": 0.0101,
+      "f1": 0.0078,
+      "tp": 1,
+      "fp": 157,
+      "fn": 98,
+      "support": 99
+    },
+    "snare": {
+      "instrument": "snare",
+      "precision": 0.0708,
+      "recall": 0.1532,
+      "f1": 0.0969,
+      "tp": 17,
+      "fp": 223,
+      "fn": 94,
+      "support": 111
+    },
+    "hihat": {
+      "instrument": "hihat",
+      "precision": 0.3481,
+      "recall": 0.2089,
+      "f1": 0.2611,
+      "tp": 47,
+      "fp": 88,
+      "fn": 178,
+      "support": 225
+    }
+  },
+  "confusion_matrix": {
+    "hihat": {
+      "kick": 2,
+      "hihat": 47,
+      "ride": 3,
+      "snare": 2,
+      "__miss__": 171,
+      "rim": 0,
+      "tom_hi": 0,
+      "tom_lo": 0,
+      "tom_mid": 0
+    },
+    "kick": {
+      "snare": 13,
+      "tom_lo": 2,
+      "ride": 1,
+      "hihat": 2,
+      "kick": 1,
+      "tom_hi": 1,
+      "__miss__": 79,
+      "rim": 0,
+      "tom_mid": 0
+    },
+    "snare": {
+      "hihat": 10,
+      "kick": 13,
+      "snare": 17,
+      "ride": 2,
+      "tom_mid": 3,
+      "tom_lo": 1,
+      "tom_hi": 1,
+      "__miss__": 64,
+      "rim": 0
+    },
+    "tom_hi": {
+      "kick": 3,
+      "__miss__": 3,
+      "snare": 0,
+      "hihat": 0
+    },
+    "tom_mid": {
+      "snare": 3,
+      "__miss__": 3,
+      "kick": 0,
+      "hihat": 0
+    },
+    "tom_lo": {
+      "tom_mid": 1,
+      "hihat": 1,
+      "kick": 1,
+      "__miss__": 6,
+      "snare": 0
+    },
+    "crash": {
+      "hihat": 5,
+      "ride": 1,
+      "snare": 4,
+      "__miss__": 5,
+      "kick": 0
+    },
+    "__fa__": {
+      "kick": 138,
+      "snare": 201,
+      "tom_hi": 95,
+      "tom_mid": 223,
+      "rim": 23,
+      "hihat": 70,
+      "tom_lo": 153,
+      "ride": 7
+    }
+  }
+}

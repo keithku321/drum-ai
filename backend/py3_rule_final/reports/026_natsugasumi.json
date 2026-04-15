@@ -1,0 +1,139 @@
+{
+  "slug": "026_natsugasumi",
+  "title": "夏霞",
+  "ground_truth": "/tmp/benchmark_dataset/026_natsugasumi/ground_truth.json",
+  "prediction": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/026_natsugasumi.json",
+  "ground_truth_events": 1070,
+  "prediction_events": 2006,
+  "macro_avg": {
+    "precision": 0.04,
+    "recall": 0.0366,
+    "f1": 0.036
+  },
+  "timing_stats": {
+    "n_matched": 389,
+    "mean_error_ms": 16.77,
+    "median_error_ms": 14.3,
+    "std_error_ms": 12.06,
+    "max_error_ms": 49.0,
+    "within_10ms_pct": 34.4,
+    "within_20ms_pct": 66.6
+  },
+  "per_instrument": {
+    "kick": {
+      "instrument": "kick",
+      "precision": 0.0168,
+      "recall": 0.0212,
+      "f1": 0.0187,
+      "tp": 4,
+      "fp": 234,
+      "fn": 185,
+      "support": 189
+    },
+    "snare": {
+      "instrument": "snare",
+      "precision": 0.0273,
+      "recall": 0.0453,
+      "f1": 0.0341,
+      "tp": 15,
+      "fp": 535,
+      "fn": 316,
+      "support": 331
+    },
+    "hihat": {
+      "instrument": "hihat",
+      "precision": 0.076,
+      "recall": 0.0433,
+      "f1": 0.0552,
+      "tp": 13,
+      "fp": 158,
+      "fn": 287,
+      "support": 300
+    }
+  },
+  "confusion_matrix": {
+    "crash": {
+      "snare": 13,
+      "rim": 1,
+      "__miss__": 17,
+      "kick": 0,
+      "hihat": 0
+    },
+    "kick": {
+      "tom_hi": 27,
+      "tom_mid": 11,
+      "snare": 20,
+      "kick": 4,
+      "hihat": 1,
+      "rim": 1,
+      "__miss__": 125,
+      "crash": 0,
+      "ride": 0,
+      "tom_lo": 0
+    },
+    "hihat": {
+      "snare": 82,
+      "hihat": 13,
+      "ride": 16,
+      "kick": 6,
+      "tom_mid": 2,
+      "rim": 1,
+      "__miss__": 180,
+      "crash": 0,
+      "tom_hi": 0,
+      "tom_lo": 0
+    },
+    "snare": {
+      "kick": 61,
+      "ride": 6,
+      "hihat": 33,
+      "tom_mid": 3,
+      "snare": 15,
+      "tom_hi": 2,
+      "tom_lo": 1,
+      "__miss__": 210,
+      "crash": 0,
+      "rim": 0
+    },
+    "tom_lo": {
+      "snare": 4,
+      "tom_hi": 1,
+      "hihat": 2,
+      "tom_lo": 1,
+      "__miss__": 11,
+      "kick": 0
+    },
+    "ride": {
+      "snare": 37,
+      "tom_mid": 5,
+      "tom_hi": 13,
+      "kick": 2,
+      "hihat": 3,
+      "ride": 1,
+      "__miss__": 120
+    },
+    "tom_hi": {
+      "hihat": 1,
+      "__miss__": 3,
+      "kick": 0,
+      "snare": 0
+    },
+    "rim": {
+      "__miss__": 15,
+      "kick": 0,
+      "snare": 0,
+      "hihat": 0
+    },
+    "__fa__": {
+      "kick": 165,
+      "tom_lo": 212,
+      "snare": 379,
+      "tom_hi": 286,
+      "tom_mid": 372,
+      "hihat": 118,
+      "ride": 26,
+      "rim": 56,
+      "crash": 3
+    }
+  }
+}

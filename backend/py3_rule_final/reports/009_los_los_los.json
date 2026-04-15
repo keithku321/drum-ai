@@ -1,0 +1,143 @@
+{
+  "slug": "009_los_los_los",
+  "title": "Los! Los! Los!",
+  "ground_truth": "/tmp/benchmark_dataset/009_los_los_los/ground_truth.json",
+  "prediction": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/009_los_los_los.json",
+  "ground_truth_events": 1799,
+  "prediction_events": 2510,
+  "macro_avg": {
+    "precision": 0.0987,
+    "recall": 0.0984,
+    "f1": 0.0971
+  },
+  "timing_stats": {
+    "n_matched": 797,
+    "mean_error_ms": 23.16,
+    "median_error_ms": 22.4,
+    "std_error_ms": 14.04,
+    "max_error_ms": 49.9,
+    "within_10ms_pct": 23.8,
+    "within_20ms_pct": 43.9
+  },
+  "per_instrument": {
+    "kick": {
+      "instrument": "kick",
+      "precision": 0.2019,
+      "recall": 0.2132,
+      "f1": 0.2074,
+      "tp": 145,
+      "fp": 573,
+      "fn": 535,
+      "support": 680
+    },
+    "snare": {
+      "instrument": "snare",
+      "precision": 0.0593,
+      "recall": 0.0667,
+      "f1": 0.0628,
+      "tp": 31,
+      "fp": 492,
+      "fn": 434,
+      "support": 465
+    },
+    "hihat": {
+      "instrument": "hihat",
+      "precision": 0.035,
+      "recall": 0.0152,
+      "f1": 0.0211,
+      "tp": 5,
+      "fp": 138,
+      "fn": 325,
+      "support": 330
+    }
+  },
+  "confusion_matrix": {
+    "ride": {
+      "kick": 1,
+      "tom_lo": 1,
+      "__miss__": 10,
+      "snare": 0,
+      "hihat": 0
+    },
+    "snare": {
+      "kick": 58,
+      "tom_hi": 24,
+      "tom_lo": 36,
+      "hihat": 10,
+      "snare": 31,
+      "tom_mid": 8,
+      "ride": 4,
+      "rim": 4,
+      "__miss__": 290
+    },
+    "kick": {
+      "snare": 75,
+      "kick": 145,
+      "tom_hi": 26,
+      "rim": 15,
+      "hihat": 22,
+      "tom_mid": 9,
+      "tom_lo": 16,
+      "ride": 3,
+      "__miss__": 369
+    },
+    "tom_mid": {
+      "snare": 8,
+      "tom_hi": 4,
+      "hihat": 7,
+      "kick": 6,
+      "rim": 1,
+      "__miss__": 31
+    },
+    "hihat": {
+      "hihat": 5,
+      "kick": 112,
+      "snare": 44,
+      "rim": 8,
+      "tom_lo": 5,
+      "tom_hi": 2,
+      "ride": 1,
+      "__miss__": 153,
+      "tom_mid": 0
+    },
+    "crash": {
+      "snare": 18,
+      "kick": 16,
+      "ride": 1,
+      "tom_mid": 2,
+      "tom_hi": 2,
+      "hihat": 4,
+      "__miss__": 31
+    },
+    "tom_hi": {
+      "kick": 16,
+      "snare": 11,
+      "tom_hi": 9,
+      "tom_mid": 1,
+      "tom_lo": 4,
+      "ride": 1,
+      "hihat": 2,
+      "__miss__": 45
+    },
+    "tom_lo": {
+      "kick": 3,
+      "hihat": 2,
+      "tom_mid": 3,
+      "snare": 5,
+      "tom_hi": 2,
+      "rim": 2,
+      "tom_lo": 2,
+      "__miss__": 73
+    },
+    "__fa__": {
+      "snare": 331,
+      "tom_hi": 312,
+      "tom_mid": 318,
+      "kick": 361,
+      "rim": 57,
+      "tom_lo": 223,
+      "hihat": 91,
+      "ride": 20
+    }
+  }
+}

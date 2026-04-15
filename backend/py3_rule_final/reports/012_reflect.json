@@ -1,0 +1,121 @@
+{
+  "slug": "012_reflect",
+  "title": "REFLECT - Gawr Gura",
+  "ground_truth": "/tmp/benchmark_dataset/012_reflect/ground_truth.json",
+  "prediction": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/012_reflect.json",
+  "ground_truth_events": 1009,
+  "prediction_events": 2098,
+  "macro_avg": {
+    "precision": 0.2259,
+    "recall": 0.1764,
+    "f1": 0.1824
+  },
+  "timing_stats": {
+    "n_matched": 711,
+    "mean_error_ms": 16.6,
+    "median_error_ms": 16.3,
+    "std_error_ms": 6.52,
+    "max_error_ms": 46.8,
+    "within_10ms_pct": 11.4,
+    "within_20ms_pct": 78.6
+  },
+  "per_instrument": {
+    "kick": {
+      "instrument": "kick",
+      "precision": 0.347,
+      "recall": 0.2317,
+      "f1": 0.2779,
+      "tp": 76,
+      "fp": 143,
+      "fn": 252,
+      "support": 328
+    },
+    "snare": {
+      "instrument": "snare",
+      "precision": 0.0776,
+      "recall": 0.1793,
+      "f1": 0.1083,
+      "tp": 52,
+      "fp": 618,
+      "fn": 238,
+      "support": 290
+    },
+    "hihat": {
+      "instrument": "hihat",
+      "precision": 0.2529,
+      "recall": 0.1181,
+      "f1": 0.161,
+      "tp": 43,
+      "fp": 127,
+      "fn": 321,
+      "support": 364
+    }
+  },
+  "confusion_matrix": {
+    "kick": {
+      "tom_mid": 20,
+      "snare": 38,
+      "kick": 76,
+      "tom_lo": 84,
+      "tom_hi": 9,
+      "hihat": 7,
+      "rim": 11,
+      "__miss__": 83,
+      "ride": 0
+    },
+    "hihat": {
+      "hihat": 43,
+      "snare": 88,
+      "tom_hi": 3,
+      "tom_mid": 4,
+      "rim": 32,
+      "tom_lo": 11,
+      "kick": 12,
+      "__miss__": 171,
+      "ride": 0
+    },
+    "snare": {
+      "snare": 52,
+      "rim": 130,
+      "hihat": 55,
+      "tom_lo": 13,
+      "tom_mid": 4,
+      "__miss__": 36,
+      "kick": 0,
+      "ride": 0,
+      "tom_hi": 0
+    },
+    "crash": {
+      "snare": 7,
+      "tom_lo": 7,
+      "rim": 1,
+      "kick": 1,
+      "tom_mid": 1,
+      "__miss__": 5,
+      "hihat": 0
+    },
+    "tom_lo": {
+      "tom_hi": 1,
+      "__miss__": 1,
+      "kick": 0,
+      "snare": 0,
+      "hihat": 0
+    },
+    "ride": {
+      "hihat": 1,
+      "__miss__": 2,
+      "kick": 0,
+      "snare": 0
+    },
+    "__fa__": {
+      "snare": 485,
+      "tom_lo": 162,
+      "tom_hi": 306,
+      "tom_mid": 131,
+      "kick": 130,
+      "rim": 102,
+      "hihat": 64,
+      "ride": 7
+    }
+  }
+}

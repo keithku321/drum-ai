@@ -1,0 +1,137 @@
+{
+  "slug": "016_usseewa",
+  "title": "うっせぇわ",
+  "ground_truth": "/tmp/benchmark_dataset/016_usseewa/ground_truth.json",
+  "prediction": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/016_usseewa.json",
+  "ground_truth_events": 1712,
+  "prediction_events": 1298,
+  "macro_avg": {
+    "precision": 0.0651,
+    "recall": 0.0233,
+    "f1": 0.0331
+  },
+  "timing_stats": {
+    "n_matched": 441,
+    "mean_error_ms": 21.83,
+    "median_error_ms": 19.8,
+    "std_error_ms": 8.62,
+    "max_error_ms": 48.6,
+    "within_10ms_pct": 4.1,
+    "within_20ms_pct": 50.6
+  },
+  "per_instrument": {
+    "kick": {
+      "instrument": "kick",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 44,
+      "fn": 529,
+      "support": 529
+    },
+    "snare": {
+      "instrument": "snare",
+      "precision": 0.1094,
+      "recall": 0.0543,
+      "f1": 0.0725,
+      "tp": 21,
+      "fp": 171,
+      "fn": 366,
+      "support": 387
+    },
+    "hihat": {
+      "instrument": "hihat",
+      "precision": 0.086,
+      "recall": 0.0157,
+      "f1": 0.0266,
+      "tp": 8,
+      "fp": 85,
+      "fn": 500,
+      "support": 508
+    }
+  },
+  "confusion_matrix": {
+    "snare": {
+      "tom_mid": 30,
+      "snare": 21,
+      "tom_lo": 8,
+      "rim": 11,
+      "tom_hi": 13,
+      "hihat": 8,
+      "kick": 7,
+      "__miss__": 289,
+      "ride": 0
+    },
+    "tom_lo": {
+      "tom_mid": 16,
+      "hihat": 1,
+      "tom_hi": 6,
+      "tom_lo": 5,
+      "snare": 2,
+      "rim": 4,
+      "kick": 1,
+      "__miss__": 121
+    },
+    "crash": {
+      "snare": 4,
+      "hihat": 18,
+      "tom_mid": 2,
+      "ride": 1,
+      "tom_lo": 2,
+      "kick": 3,
+      "rim": 2,
+      "__miss__": 53
+    },
+    "kick": {
+      "tom_hi": 6,
+      "rim": 18,
+      "snare": 20,
+      "hihat": 27,
+      "tom_mid": 18,
+      "tom_lo": 6,
+      "ride": 1,
+      "__miss__": 433,
+      "kick": 0
+    },
+    "hihat": {
+      "tom_mid": 93,
+      "rim": 26,
+      "kick": 2,
+      "snare": 15,
+      "tom_lo": 20,
+      "hihat": 8,
+      "__miss__": 344,
+      "ride": 0,
+      "tom_hi": 0
+    },
+    "tom_hi": {
+      "tom_lo": 1,
+      "rim": 3,
+      "snare": 3,
+      "tom_mid": 3,
+      "kick": 1,
+      "__miss__": 22,
+      "hihat": 0
+    },
+    "tom_mid": {
+      "rim": 1,
+      "snare": 1,
+      "tom_mid": 2,
+      "tom_lo": 1,
+      "__miss__": 9,
+      "kick": 0,
+      "hihat": 0
+    },
+    "__fa__": {
+      "tom_mid": 477,
+      "tom_lo": 107,
+      "hihat": 31,
+      "snare": 126,
+      "kick": 30,
+      "rim": 31,
+      "tom_hi": 52,
+      "ride": 3
+    }
+  }
+}

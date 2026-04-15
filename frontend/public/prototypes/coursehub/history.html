@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My History — CourseHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">◈</span>
+        <span>Course<strong>Hub</strong></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="lecture.html">Lectures</a>
+        <a href="poll.html">Polls</a>
+        <a href="history.html" class="active">History</a>
+      </div>
+      <div class="nav-actions">
+        <button class="lang-btn" onclick="toggleLang(this)">
+          <span class="lang-en">中文</span>
+          <span class="lang-zh" style="display:none">English</span>
+        </button>
+        <span class="user-pill">👤 student_a</span>
+        <a href="#" class="btn-outline btn-sm">Log Out</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="lecture-tag-lg">Activity</div>
+      <h1 class="page-title">My History</h1>
+      <p class="page-subtitle">A complete record of your votes and comments throughout the course.</p>
+    </div>
+  </section>
+
+  <div class="container history-layout">
+
+    <!-- VOTING HISTORY -->
+    <section class="history-section">
+      <div class="history-section-header">
+        <h2>🗳️ Voting History</h2>
+        <span class="count-badge">3 votes</span>
+      </div>
+
+      <div class="history-table-wrap">
+        <table class="history-table">
+          <thead>
+            <tr>
+              <th>Poll Question</th>
+              <th>Your Vote</th>
+              <th>Status</th>
+              <th>Date</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="question-cell">Which backend framework do you prefer for this project?</td>
+              <td><span class="vote-chip">A — Spring Boot</span></td>
+              <td><span class="poll-status active">Live</span></td>
+              <td class="date-cell">12 Mar 2025</td>
+              <td><a href="poll.html" class="link-action">Change →</a></td>
+            </tr>
+            <tr>
+              <td class="question-cell">Which IDE do you use primarily for this course?</td>
+              <td><span class="vote-chip">A — IntelliJ IDEA</span></td>
+              <td><span class="poll-status closed">Closed</span></td>
+              <td class="date-cell">5 Mar 2025</td>
+              <td><span class="disabled-action">Closed</span></td>
+            </tr>
+            <tr>
+              <td class="question-cell">How satisfied are you with the course materials so far?</td>
+              <td><span class="vote-chip">B — Very satisfied</span></td>
+              <td><span class="poll-status closed">Closed</span></td>
+              <td class="date-cell">1 Mar 2025</td>
+              <td><span class="disabled-action">Closed</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- COMMENT HISTORY -->
+    <section class="history-section">
+      <div class="history-section-header">
+        <h2>💬 Comment History</h2>
+        <span class="count-badge">4 comments</span>
+      </div>
+
+      <div class="comment-history-list">
+
+        <div class="comment-history-item">
+          <div class="ch-header">
+            <span class="ch-lecture">📖 Lecture 02 — Spring Security &amp; RBAC</span>
+            <span class="ch-date">12 Mar 2025, 14:32</span>
+          </div>
+          <p class="ch-body">The difference between <code>antMatchers</code> (deprecated) and <code>requestMatchers</code> in Spring Boot 3 was really confusing at first. The slides clarified it well!</p>
+          <div class="ch-actions">
+            <button class="edit-btn-sm" onclick="editComment(this)">✏️ Edit</button>
+          </div>
+          <form class="edit-form" style="display:none">
+            <textarea class="comment-textarea" style="margin-top:0.5rem">The difference between antMatchers (deprecated) and requestMatchers in Spring Boot 3 was really confusing at first. The slides clarified it well!</textarea>
+            <div style="display:flex;gap:0.5rem;margin-top:0.5rem">
+              <button type="button" class="btn-primary btn-sm" onclick="saveComment(this)">Save</button>
+              <button type="button" class="btn-outline btn-sm" onclick="cancelEdit(this)">Cancel</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="comment-history-item">
+          <div class="ch-header">
+            <span class="ch-lecture">📖 Lecture 03 — JPA &amp; H2 Database</span>
+            <span class="ch-date">8 Mar 2025, 11:15</span>
+          </div>
+          <p class="ch-body">Can we use <code>@Query</code> annotation with native SQL in H2? It doesn't seem to support all PostgreSQL functions.</p>
+          <div class="ch-actions">
+            <button class="edit-btn-sm" onclick="editComment(this)">✏️ Edit</button>
+          </div>
+          <form class="edit-form" style="display:none">
+            <textarea class="comment-textarea" style="margin-top:0.5rem">Can we use @Query annotation with native SQL in H2? It doesn't seem to support all PostgreSQL functions.</textarea>
+            <div style="display:flex;gap:0.5rem;margin-top:0.5rem">
+              <button type="button" class="btn-primary btn-sm" onclick="saveComment(this)">Save</button>
+              <button type="button" class="btn-outline btn-sm" onclick="cancelEdit(this)">Cancel</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="comment-history-item">
+          <div class="ch-header">
+            <span class="ch-lecture">📖 Lecture 01 — Introduction to Spring Boot</span>
+            <span class="ch-date">3 Mar 2025, 09:50</span>
+          </div>
+          <p class="ch-body">Great intro! The comparison between Spring Boot 2 and 3 migration changes was very helpful for understanding why we use <code>jakarta.*</code> now.</p>
+          <div class="ch-actions">
+            <button class="edit-btn-sm" onclick="editComment(this)">✏️ Edit</button>
+          </div>
+          <form class="edit-form" style="display:none">
+            <textarea class="comment-textarea" style="margin-top:0.5rem">Great intro! The comparison between Spring Boot 2 and 3 migration changes was very helpful.</textarea>
+            <div style="display:flex;gap:0.5rem;margin-top:0.5rem">
+              <button type="button" class="btn-primary btn-sm" onclick="saveComment(this)">Save</button>
+              <button type="button" class="btn-outline btn-sm" onclick="cancelEdit(this)">Cancel</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="comment-history-item">
+          <div class="ch-header">
+            <span class="ch-lecture">📖 Lecture 04 — JSP &amp; JSTL</span>
+            <span class="ch-date">28 Feb 2025, 16:08</span>
+          </div>
+          <p class="ch-body">Do we need to define the base.jspf taglib declarations for every page or can we set it globally in web.xml?</p>
+          <div class="ch-actions">
+            <button class="edit-btn-sm" onclick="editComment(this)">✏️ Edit</button>
+          </div>
+          <form class="edit-form" style="display:none">
+            <textarea class="comment-textarea" style="margin-top:0.5rem">Do we need to define the base.jspf taglib declarations for every page or can we set it globally in web.xml?</textarea>
+            <div style="display:flex;gap:0.5rem;margin-top:0.5rem">
+              <button type="button" class="btn-primary btn-sm" onclick="saveComment(this)">Save</button>
+              <button type="button" class="btn-outline btn-sm" onclick="cancelEdit(this)">Cancel</button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0">
+        <span>© 2025 CourseHub · COMP 3800SEF Group Project</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleLang(btn) {
+      const en = btn.querySelector('.lang-en');
+      const zh = btn.querySelector('.lang-zh');
+      if (en.style.display === 'none') {
+        en.style.display = ''; zh.style.display = 'none';
+      } else {
+        en.style.display = 'none'; zh.style.display = '';
+      }
+    }
+    function editComment(btn) {
+      const item = btn.closest('.comment-history-item');
+      item.querySelector('.ch-body').style.display = 'none';
+      item.querySelector('.ch-actions').style.display = 'none';
+      item.querySelector('.edit-form').style.display = 'block';
+    }
+    function saveComment(btn) {
+      const item = btn.closest('.comment-history-item');
+      const newText = item.querySelector('textarea').value;
+      item.querySelector('.ch-body').textContent = newText;
+      item.querySelector('.ch-body').style.display = '';
+      item.querySelector('.ch-actions').style.display = '';
+      item.querySelector('.edit-form').style.display = 'none';
+    }
+    function cancelEdit(btn) {
+      const item = btn.closest('.comment-history-item');
+      item.querySelector('.ch-body').style.display = '';
+      item.querySelector('.ch-actions').style.display = '';
+      item.querySelector('.edit-form').style.display = 'none';
+    }
+  </script>
+</body>
+</html>

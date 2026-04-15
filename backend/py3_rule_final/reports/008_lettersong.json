@@ -1,0 +1,127 @@
+{
+  "slug": "008_lettersong",
+  "title": "Lettersong",
+  "ground_truth": "/tmp/benchmark_dataset/008_lettersong/ground_truth.json",
+  "prediction": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/008_lettersong.json",
+  "ground_truth_events": 800,
+  "prediction_events": 4057,
+  "macro_avg": {
+    "precision": 0.0087,
+    "recall": 0.0197,
+    "f1": 0.0086
+  },
+  "timing_stats": {
+    "n_matched": 136,
+    "mean_error_ms": 22.86,
+    "median_error_ms": 18.9,
+    "std_error_ms": 14.32,
+    "max_error_ms": 49.4,
+    "within_10ms_pct": 22.8,
+    "within_20ms_pct": 50.7
+  },
+  "per_instrument": {
+    "kick": {
+      "instrument": "kick",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 588,
+      "fn": 171,
+      "support": 171
+    },
+    "snare": {
+      "instrument": "snare",
+      "precision": 0.0035,
+      "recall": 0.0421,
+      "f1": 0.0065,
+      "tp": 4,
+      "fp": 1136,
+      "fn": 91,
+      "support": 95
+    },
+    "hihat": {
+      "instrument": "hihat",
+      "precision": 0.0226,
+      "recall": 0.0171,
+      "f1": 0.0195,
+      "tp": 8,
+      "fp": 346,
+      "fn": 460,
+      "support": 468
+    }
+  },
+  "confusion_matrix": {
+    "hihat": {
+      "ride": 4,
+      "snare": 45,
+      "tom_mid": 4,
+      "hihat": 8,
+      "rim": 16,
+      "kick": 13,
+      "tom_hi": 3,
+      "__miss__": 375,
+      "tom_lo": 0
+    },
+    "kick": {
+      "tom_hi": 9,
+      "hihat": 1,
+      "snare": 3,
+      "tom_mid": 2,
+      "tom_lo": 1,
+      "ride": 1,
+      "__miss__": 154,
+      "kick": 0,
+      "rim": 0
+    },
+    "snare": {
+      "snare": 4,
+      "tom_hi": 6,
+      "tom_mid": 2,
+      "hihat": 1,
+      "__miss__": 82,
+      "kick": 0,
+      "ride": 0,
+      "rim": 0,
+      "tom_lo": 0
+    },
+    "crash": {
+      "snare": 4,
+      "rim": 1,
+      "hihat": 1,
+      "__miss__": 29,
+      "kick": 0
+    },
+    "tom_hi": {
+      "rim": 2,
+      "__miss__": 12,
+      "kick": 0,
+      "snare": 0,
+      "hihat": 0
+    },
+    "tom_mid": {
+      "snare": 1,
+      "kick": 1,
+      "tom_lo": 1,
+      "__miss__": 6,
+      "hihat": 0
+    },
+    "tom_lo": {
+      "rim": 1,
+      "snare": 1,
+      "__miss__": 6,
+      "kick": 0,
+      "hihat": 0
+    },
+    "__fa__": {
+      "snare": 1082,
+      "rim": 257,
+      "hihat": 343,
+      "kick": 574,
+      "tom_lo": 493,
+      "tom_mid": 546,
+      "tom_hi": 607,
+      "ride": 19
+    }
+  }
+}

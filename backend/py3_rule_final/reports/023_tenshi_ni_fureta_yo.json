@@ -1,0 +1,132 @@
+{
+  "slug": "023_tenshi_ni_fureta_yo",
+  "title": "天使にふれたよ！",
+  "ground_truth": "/tmp/benchmark_dataset/023_tenshi_ni_fureta_yo/ground_truth.json",
+  "prediction": "/tmp/benchmark_dataset/benchmark_results/py3_rule/predictions/023_tenshi_ni_fureta_yo.json",
+  "ground_truth_events": 1485,
+  "prediction_events": 1916,
+  "macro_avg": {
+    "precision": 0.0098,
+    "recall": 0.0133,
+    "f1": 0.0108
+  },
+  "timing_stats": {
+    "n_matched": 107,
+    "mean_error_ms": 27.73,
+    "median_error_ms": 30.0,
+    "std_error_ms": 15.23,
+    "max_error_ms": 49.5,
+    "within_10ms_pct": 18.7,
+    "within_20ms_pct": 36.4
+  },
+  "per_instrument": {
+    "kick": {
+      "instrument": "kick",
+      "precision": 0.0128,
+      "recall": 0.0174,
+      "f1": 0.0148,
+      "tp": 6,
+      "fp": 461,
+      "fn": 339,
+      "support": 345
+    },
+    "snare": {
+      "instrument": "snare",
+      "precision": 0.0119,
+      "recall": 0.0207,
+      "f1": 0.0151,
+      "tp": 6,
+      "fp": 498,
+      "fn": 284,
+      "support": 290
+    },
+    "hihat": {
+      "instrument": "hihat",
+      "precision": 0.0045,
+      "recall": 0.0017,
+      "f1": 0.0025,
+      "tp": 1,
+      "fp": 219,
+      "fn": 591,
+      "support": 592
+    }
+  },
+  "confusion_matrix": {
+    "snare": {
+      "tom_hi": 2,
+      "hihat": 6,
+      "kick": 14,
+      "tom_mid": 2,
+      "snare": 6,
+      "__miss__": 260,
+      "ride": 0,
+      "rim": 0,
+      "tom_lo": 0
+    },
+    "crash": {
+      "ride": 10,
+      "snare": 5,
+      "hihat": 12,
+      "tom_lo": 1,
+      "kick": 2,
+      "__miss__": 70
+    },
+    "kick": {
+      "kick": 6,
+      "snare": 11,
+      "hihat": 4,
+      "tom_hi": 2,
+      "ride": 1,
+      "tom_lo": 1,
+      "__miss__": 320,
+      "rim": 0,
+      "tom_mid": 0
+    },
+    "hihat": {
+      "kick": 3,
+      "tom_mid": 2,
+      "snare": 6,
+      "hihat": 1,
+      "tom_lo": 1,
+      "ride": 1,
+      "__miss__": 578,
+      "rim": 0,
+      "tom_hi": 0
+    },
+    "tom_hi": {
+      "tom_mid": 1,
+      "hihat": 2,
+      "kick": 2,
+      "snare": 1,
+      "__miss__": 41
+    },
+    "tom_lo": {
+      "snare": 1,
+      "hihat": 1,
+      "__miss__": 38,
+      "kick": 0
+    },
+    "ride": {
+      "__miss__": 69,
+      "kick": 0,
+      "snare": 0,
+      "hihat": 0
+    },
+    "tom_mid": {
+      "__miss__": 2,
+      "kick": 0,
+      "snare": 0,
+      "hihat": 0
+    },
+    "__fa__": {
+      "snare": 474,
+      "tom_hi": 271,
+      "tom_mid": 336,
+      "kick": 440,
+      "tom_lo": 54,
+      "hihat": 194,
+      "ride": 35,
+      "rim": 5
+    }
+  }
+}
